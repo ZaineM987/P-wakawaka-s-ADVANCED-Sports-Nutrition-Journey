@@ -1,0 +1,3042 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pīwakawaka's Sports Nutrition &amp; Exercise Biochemistry Journey</title>
+    <!-- Tailwind CSS CDN for responsive utility styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tone.js CDN for synthesized, zero-external-URL sound effects and ambient music -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <!-- Macron-verified Gold Master Typography: Lora (700) for warm headings + Inter for crisp mobile UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Lora:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        /* =====================================================================
+           GOLD MASTER PĪWAKAWAKA ADVANCED SANCTUARY STYLESHEET (AGES 4-6)
+           - Journey 4: Sports Nutrition & Exercise Biochemistry (60 Concepts)
+           - Playbook v1.1 Certified 9-Phase QATP (Phases 0-8) Gold Master Build
+           - Macron-safe Lora 700 + Inter lock (zero synthetic bold clipping)
+           - Unified Pounamu Fern-Mist calming low-glare backdrop (#ecf7f2)
+           - Unrestricted smartphone vertical scrolling (touch-action: pan-y)
+           - Full WCAG 2.1 AA contrast & prefers-reduced-motion coverage
+           ===================================================================== */
+        html, body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #ecf7f2;
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+            overscroll-behavior-y: none;
+            touch-action: pan-y !important;
+        }
+
+        /* Macron-Verified Heading Lock: prevents fallback substitution & top-edge clipping */
+        h1, h2, h3, .serif-heading {
+            font-family: 'Lora', Georgia, serif;
+            font-weight: 700 !important;
+            font-synthesis: none;
+            line-height: 1.25;
+            letter-spacing: -0.015em;
+        }
+
+        /* Subtle Botanical / Nutrition Sanctuary Grid Pattern */
+        .sanctuary-grid {
+            background-image:
+                radial-gradient(circle at center, rgba(16, 185, 129, 0.14) 2px, transparent 2px),
+                linear-gradient(to right, rgba(5, 150, 105, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(5, 150, 105, 0.06) 1px, transparent 1px);
+            background-size: 40px 40px;
+            z-index: 0;
+        }
+
+        /* Gentle ambient animations */
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px) scale(1) rotate(-1deg); }
+            50% { transform: translateY(-10px) scale(1.02) rotate(1deg); }
+            100% { transform: translateY(0px) scale(1) rotate(-1deg); }
+        }
+
+        .animate-bounce-fast {
+            animation: bounce-fast 0.55s ease-in-out infinite;
+        }
+        @keyframes bounce-fast {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-18px) scale(1.05); }
+        }
+
+        .animate-pulse-glow {
+            animation: pulse-glow 2.5s infinite alternate;
+        }
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 14px rgba(16, 185, 129, 0.28); }
+            100% { box-shadow: 0 0 32px rgba(14, 165, 233, 0.45); }
+        }
+
+        .animate-next-pulse {
+            animation: next-pulse 1.6s ease-in-out infinite;
+        }
+        @keyframes next-pulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 6px 0px #065f46, 0 0 0 0 rgba(16, 185, 129, 0.5); }
+            50% { transform: scale(1.025); box-shadow: 0 6px 0px #065f46, 0 0 0 12px rgba(16, 185, 129, 0); }
+        }
+
+        /* Tactile child-friendly game buttons with pan-y scroll safety */
+        .game-btn {
+            box-shadow: 0 5px 0px rgba(6, 95, 70, 0.18);
+            transition: transform 0.12s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.12s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s ease;
+            touch-action: pan-y !important;
+        }
+        .game-btn:active:not(:disabled) {
+            transform: translateY(3px) !important;
+            box-shadow: 0 2px 0px rgba(0, 0, 0, 0.15) !important;
+        }
+        .level-locked {
+            filter: grayscale(100%) opacity(0.62);
+            pointer-events: none;
+        }
+
+        /* Gentle wobble for wrong-answer cue (never harsh) */
+        .error-shake {
+            animation: shake 0.42s cubic-bezier(.36, .07, .19, .97) both;
+        }
+        @keyframes shake {
+            10%, 90% { transform: translate3d(-2px, 0, 0); }
+            20%, 80% { transform: translate3d(4px, 0, 0); }
+            30%, 50%, 70% { transform: translate3d(-6px, 0, 0); }
+            40%, 60% { transform: translate3d(6px, 0, 0); }
+        }
+
+        /* Screen slide transitions */
+        .screen-container {
+            transition: transform 0.55s cubic-bezier(0.34, 1.36, 0.64, 1), opacity 0.4s ease-in-out;
+        }
+        .slide-in-right { transform: translateX(0%); opacity: 1; pointer-events: auto; }
+        .slide-out-left { transform: translateX(-100%); opacity: 0; pointer-events: none; }
+        .slide-out-right { transform: translateX(100%); opacity: 0; pointer-events: none; }
+
+        /* Confetti particles */
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            animation: pop 0.95s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+            z-index: 100;
+            font-size: 2rem;
+        }
+        @keyframes pop {
+            0% { transform: translate(-50%, -50%) scale(0.5); opacity: 1; }
+            100% { transform: translate(var(--tx), var(--ty)) scale(1.45) rotate(var(--rot)); opacity: 0; }
+        }
+
+        /* Mastery-driven progress stars */
+        .star-filled {
+            filter: grayscale(0%) opacity(1) drop-shadow(0 0 5px rgba(245, 158, 11, 0.8));
+            transform: scale(1.12);
+            transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .star-empty {
+            filter: grayscale(100%) opacity(0.35);
+            transform: scale(0.88);
+            transition: all 0.25s;
+        }
+
+        /* Smartphone Scroll System */
+        .scroll-area {
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior-y: contain;
+            touch-action: pan-y !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+            height: 100%;
+        }
+        .scroll-area * {
+            touch-action: pan-y !important;
+        }
+        .scroll-area::-webkit-scrollbar { width: 8px; }
+        .scroll-area::-webkit-scrollbar-track { background: rgba(16, 185, 129, 0.08); border-radius: 10px; }
+        .scroll-area::-webkit-scrollbar-thumb { background: rgba(5, 150, 105, 0.45); border-radius: 10px; }
+
+        /* Active TTS highlight halo */
+        .tts-active {
+            box-shadow: 0 0 0 5px rgba(14, 165, 233, 0.5) !important;
+            border-color: #0284c7 !important;
+            transform: scale(1.01);
+            transition: all 0.25s ease-in-out;
+        }
+
+        /* Speech bubble pointer */
+        .speech-bubble { position: relative; }
+        .speech-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 15px 15px 0;
+            border-style: solid;
+            border-color: white transparent transparent transparent;
+            display: block;
+            width: 0;
+            z-index: 1;
+        }
+        .speech-bubble::before {
+            content: '';
+            position: absolute;
+            bottom: -21px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 20px 20px 0;
+            border-style: solid;
+            border-color: #6ee7b7 transparent transparent transparent;
+            display: block;
+            width: 0;
+            z-index: 0;
+        }
+
+        /* Ambient floating sports-nutrition & biochemistry motifs */
+        .ambient-motif {
+            position: absolute;
+            opacity: 0.32;
+            animation: drift linear infinite;
+            pointer-events: none;
+            z-index: 0;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.06));
+        }
+        @keyframes drift {
+            from { transform: translateX(-18vw) rotate(0deg); }
+            to { transform: translateX(118vw) rotate(360deg); }
+        }
+
+        .sun-glow {
+            position: absolute;
+            top: -12%;
+            left: -10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(52, 211, 153, 0.22) 0%, rgba(255, 255, 255, 0) 70%);
+            border-radius: 50%;
+            animation: pulse-sun 6s infinite alternate;
+            pointer-events: none;
+            z-index: 0;
+        }
+        @keyframes pulse-sun {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.18); }
+        }
+
+        /* WCAG 2.1 AA Sensory Accessibility: Complete Reduced Motion Coverage */
+        @media (prefers-reduced-motion: reduce) {
+            .animate-float,
+            .animate-bounce,
+            .animate-bounce-fast,
+            .animate-pulse-glow,
+            .animate-next-pulse,
+            .ambient-motif,
+            .sun-glow,
+            .error-shake {
+                animation: none !important;
+            }
+            .screen-container,
+            .game-btn,
+            .star-filled,
+            .star-empty {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         AMBIENT SPORTS NUTRITION & EXERCISE BIOCHEMISTRY SANCTUARY BACKGROUND
+         ===================================================================== -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden sanctuary-grid" aria-hidden="true">
+        <div class="sun-glow"></div>
+        <div class="ambient-motif" style="top: 12%; animation-duration: 54s; font-size: 3.1rem;">🍎</div>
+        <div class="ambient-motif" style="top: 34%; animation-duration: 68s; animation-delay: -22s; font-size: 3.0rem;">💧</div>
+        <div class="ambient-motif" style="top: 56%; animation-duration: 60s; animation-delay: -11s; font-size: 3.2rem;">🥗</div>
+        <div class="ambient-motif" style="top: 76%; animation-duration: 74s; animation-delay: -34s; font-size: 3.0rem;">🧬</div>
+        <div class="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-emerald-100/75 to-transparent opacity-80"></div>
+    </div>
+
+    <!-- =====================================================================
+         10/10 ENDEMIC & NATIVE AOTEAROA NEW ZEALAND WILDLIFE SVG TEMPLATES
+         ===================================================================== -->
+    <!-- 1. Pīwakawaka (Fantail) - Flagship Host -->
+    <template id="svg-piwakawaka">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Pīwakawaka the fantail bird">
+            <path d="M44,56 C18,38 8,58 14,79 C29,69 44,74 54,64 Z" fill="#9E7B56"/>
+            <path d="M14,79 C24,84 44,83 54,73" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M18,69 C28,72 41,72 51,66" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M40,56 C40,40 50,30 65,30 C76,30 81,40 76,55 C71,70 50,75 40,56 Z" fill="#8B5A2B"/>
+            <path d="M58,32 C70,32 76,42 71,52 L54,48 Z" fill="#3D2B1F"/>
+            <path d="M62,36 Q68,35 71,38" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <ellipse cx="56" cy="54" rx="14" ry="10" fill="#F2D7B6"/>
+            <path d="M76,44 L87,42 L78,49 Z" fill="#262626"/>
+            <circle cx="67" cy="40" r="3.2" fill="#111"/>
+            <circle cx="68" cy="39" r="1.1" fill="#FFF"/>
+            <path d="M51,70 L46,85 M57,70 L58,85" stroke="#262626" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 2. Kekeno (NZ Fur Seal) -->
+    <template id="svg-kekeno">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kekeno the New Zealand fur seal">
+            <path d="M10,84 C30,94 70,94 80,69 C90,40 75,20 60,25 C50,28 45,45 35,55 C20,70 10,70 10,84 Z" fill="#4A4441"/>
+            <path d="M40,70 C50,85 70,80 60,65 Z" fill="#2F2B29"/>
+            <circle cx="66" cy="35" r="3.2" fill="#000"/>
+            <circle cx="67" cy="34" r="1" fill="#FFF"/>
+            <circle cx="80" cy="32" r="3.8" fill="#1A1A1A"/>
+            <path d="M82,35 L95,39 M82,38 L93,45" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 3. Kiwi -->
+    <template id="svg-kiwi">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kiwi bird">
+            <path d="M42,75 L42,90 M36,90 L48,90 M60,75 L60,90 M54,90 L66,90" stroke="#D97736" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="52" cy="56" rx="34" ry="25" fill="#634535"/>
+            <circle cx="27" cy="45" r="15" fill="#634535"/>
+            <path d="M14,49 Q6,64 3,80" stroke="#E8C39E" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <circle cx="22" cy="42" r="2.8" fill="#000"/>
+            <circle cx="23" cy="41" r="0.9" fill="#FFF"/>
+        </svg>
+    </template>
+
+    <!-- 4. Kererū (NZ Wood Pigeon - Endemic) -->
+    <template id="svg-kereru">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kererū the New Zealand wood pigeon">
+            <path d="M22,68 L6,86 L24,84 L36,72 Z" fill="#1E3A5F"/>
+            <ellipse cx="50" cy="58" rx="30" ry="26" fill="#0F766E"/>
+            <path d="M36,46 C48,48 64,54 68,74 C56,84 36,82 28,68 C28,58 31,50 36,46 Z" fill="#FFFFFF"/>
+            <path d="M38,44 C52,40 70,48 72,64 C60,64 46,56 38,44 Z" fill="#6D28D9" opacity="0.85"/>
+            <circle cx="68" cy="32" r="15" fill="#047857"/>
+            <path d="M81,29 L95,33 L80,38 Z" fill="#DC2626"/>
+            <path d="M81,29 L88,31 L81,34 Z" fill="#F59E0B"/>
+            <circle cx="71" cy="29" r="3.6" fill="#DC2626"/>
+            <circle cx="71" cy="29" r="2" fill="#111"/>
+            <circle cx="72" cy="28" r="0.8" fill="#FFF"/>
+            <path d="M44,82 L42,93 M56,82 L58,93" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 5. Kea (Alpine Parrot) -->
+    <template id="svg-kea">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kea the alpine parrot">
+            <path d="M40,80 L40,91 M55,80 L55,91" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+            <path d="M20,60 L6,85 L26,75 Z" fill="#4D5E3C"/>
+            <ellipse cx="45" cy="56" rx="25" ry="29" fill="#5E6B45"/>
+            <path d="M40,55 C55,55 60,70 45,75 Z" fill="#EA580C"/>
+            <circle cx="60" cy="35" r="18" fill="#5E6B45"/>
+            <path d="M75,30 C90,30 90,50 80,55 C85,45 80,40 75,40 Z" fill="#3F3F46"/>
+            <circle cx="65" cy="32" r="2.8" fill="#000"/>
+            <circle cx="66" cy="31" r="0.9" fill="#FFF"/>
+        </svg>
+    </template>
+
+    <!-- 6. Whio (Blue Duck) -->
+    <template id="svg-whio">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Whio the blue duck">
+            <ellipse cx="48" cy="61" rx="34" ry="24" fill="#475569"/>
+            <circle cx="74" cy="40" r="15" fill="#475569"/>
+            <path d="M68,55 Q78,80 40,84 Z" fill="#9A3412" opacity="0.85"/>
+            <path d="M85,36 Q98,40 88,45 Z" fill="#FDE68A"/>
+            <circle cx="77" cy="36" r="3" fill="#FACC15"/>
+            <circle cx="77" cy="36" r="1.6" fill="#000"/>
+        </svg>
+    </template>
+
+    <!-- 7. Tūī -->
+    <template id="svg-tui">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Tūī bird">
+            <path d="M28,80 Q50,90 66,70 Q76,40 60,30 Q40,30 28,52 Z" fill="#0F172A"/>
+            <path d="M32,56 Q48,46 62,64 Q46,72 32,56 Z" fill="#0F766E" opacity="0.65"/>
+            <circle cx="57" cy="57" r="6.5" fill="#FFFFFF"/>
+            <circle cx="63" cy="60" r="4.5" fill="#FFFFFF"/>
+            <circle cx="65" cy="36" r="2.6" fill="#000"/>
+            <circle cx="66" cy="35" r="0.9" fill="#FFF"/>
+            <path d="M68,32 Q87,35 69,41 Z" fill="#1E293B"/>
+        </svg>
+    </template>
+
+    <!-- 8. Ruru (Morepork Owl) -->
+    <template id="svg-ruru">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Ruru the morepork owl">
+            <ellipse cx="50" cy="66" rx="30" ry="25" fill="#5C4033"/>
+            <circle cx="50" cy="36" r="22" fill="#4A3020"/>
+            <circle cx="40" cy="36" r="8.5" fill="#FACC15"/>
+            <circle cx="60" cy="36" r="8.5" fill="#FACC15"/>
+            <circle cx="40" cy="36" r="3.5" fill="#111"/>
+            <circle cx="60" cy="36" r="3.5" fill="#111"/>
+            <circle cx="41" cy="35" r="1.2" fill="#FFF"/>
+            <circle cx="61" cy="35" r="1.2" fill="#FFF"/>
+            <path d="M45,45 L55,45 L50,55 Z" fill="#1F2937"/>
+        </svg>
+    </template>
+
+    <!-- 9. Takahē -->
+    <template id="svg-takahe">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Takahē bird">
+            <ellipse cx="45" cy="60" rx="34" ry="29" fill="#1D4ED8"/>
+            <path d="M26,46 C44,38 66,44 72,62 C56,64 34,62 26,46 Z" fill="#0D9488"/>
+            <ellipse cx="70" cy="40" rx="15" ry="18" fill="#1E3A8A"/>
+            <path d="M80,29 Q97,44 80,55 Z" fill="#DC2626"/>
+            <circle cx="75" cy="35" r="2.8" fill="#000"/>
+            <circle cx="76" cy="34" r="0.9" fill="#FFF"/>
+            <path d="M35,80 L35,94 M55,80 L55,94" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 10. Kākāpō -->
+    <template id="svg-kakapo">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kākāpō the night parrot">
+            <ellipse cx="50" cy="56" rx="35" ry="38" fill="#4D7C0F"/>
+            <circle cx="50" cy="35" r="21" fill="#65A30D"/>
+            <ellipse cx="50" cy="38" rx="16" ry="13" fill="#BEF264" opacity="0.5"/>
+            <path d="M44,40 L56,40 L50,52 Z" fill="#D6D3D1"/>
+            <circle cx="42" cy="33" r="3" fill="#111"/>
+            <circle cx="58" cy="33" r="3" fill="#111"/>
+            <circle cx="43" cy="32" r="1" fill="#FFF"/>
+            <circle cx="59" cy="32" r="1" fill="#FFF"/>
+            <path d="M16,56 Q6,70 16,84" stroke="#365314" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- =====================================================================
+         320px-HARDENED 5-CONTROL TOP-RIGHT BAR (<= 172px at 320px width)
+         ===================================================================== -->
+    <div id="top-controls-bar" class="absolute top-2 sm:top-4 right-2 sm:right-4 z-[60] flex gap-1 sm:gap-2.5 pointer-events-auto items-center max-w-[172px] min-[375px]:max-w-none justify-end">
+        <button id="btn-educator" type="button" class="game-btn bg-amber-600 hover:bg-amber-500 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Educator Notes & Voice Settings" aria-label="Educator Notes and Voice Settings">🎓</button>
+        <button id="btn-sfx" type="button" aria-pressed="true" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Sound Effects: ON" aria-label="Toggle Sound Effects">🔔</button>
+        <button id="btn-music" type="button" aria-pressed="false" class="game-btn bg-slate-500 hover:bg-teal-600 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Background Music: OFF" aria-label="Toggle Background Music">🎵</button>
+        <button id="btn-speed" type="button" data-silent-click="true" class="game-btn bg-teal-700 hover:bg-teal-600 text-white rounded-full h-[30px] min-w-[34px] min-[375px]:h-9 min-[375px]:min-w-[40px] px-1.5 sm:px-3.5 sm:h-12 flex items-center justify-center gap-1 text-sm min-[375px]:text-lg sm:text-xl font-extrabold border-2 sm:border-4 border-white shadow-md shrink-0" title="Voice Speed: Storytime Slow (Tap to change)" aria-label="Change Voice Speed">
+            <span id="speed-icon">🐢</span>
+            <span id="speed-label" class="hidden sm:inline text-xs sm:text-sm tracking-tight">Slow</span>
+        </button>
+        <button id="btn-speech" type="button" data-silent-click="true" class="game-btn bg-sky-700 hover:bg-sky-600 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Read Aloud (Tap to play or stop)" aria-label="Read Aloud">🔊</button>
+    </div>
+
+    <!-- =====================================================================
+         MAIN HUB SCREEN (UNIFIED SCROLL AREA FOR 320x568 SHORT-SCREEN COMFORT)
+         ===================================================================== -->
+    <div id="screen-hub" aria-hidden="false" class="screen-container slide-in-right absolute inset-0 flex flex-col items-center pt-14 sm:pt-20 z-20 pointer-events-none">
+        <div id="hub-scroll-area" class="w-full flex-1 min-h-0 overflow-y-auto scroll-area pointer-events-auto px-3 sm:px-4 pb-[25svh] sm:pb-16">
+            <div class="w-full max-w-5xl mx-auto flex flex-col items-center">
+                <!-- Hub Header Banner with Flagship Pīwakawaka -->
+                <div id="hub-banner" tabindex="-1" class="bg-white/95 p-4 sm:p-6 rounded-3xl shadow-xl border-4 border-emerald-300 mb-4 sm:mb-6 text-center max-w-3xl z-10 shrink-0 relative overflow-hidden w-full transition-all duration-300 focus:outline-none">
+                    <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-emerald-500 via-teal-400 to-sky-500"></div>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 mt-1">
+                        <div id="hub-mascot" class="animate-float shrink-0 w-16 h-16 sm:w-24 sm:h-24 flex items-center justify-center"></div>
+                        <div class="text-center sm:text-left">
+                            <div id="hub-mode-tag" class="inline-block bg-emerald-50 border border-emerald-200 text-emerald-900 text-[11px] sm:text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-1.5">
+                                🍎 Journey 4 • Global 60 • Ages 4–6 Sports Nutrition &amp; Biochemistry
+                            </div>
+                            <!-- Macron-safe pt-1.5 pb-0.5 padding on gradient h1 -->
+                            <h1 class="text-xl sm:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-800 via-teal-700 to-sky-800 pt-1.5 pb-0.5 serif-heading">Pīwakawaka's Sports Nutrition &amp; Exercise Biochemistry Journey</h1>
+                        </div>
+                    </div>
+                    <p class="text-emerald-950 text-sm sm:text-xl font-bold mt-2" id="hub-instruction">Kia ora! Let's discover how yummy kai turns into tiny cell power and builds bright, happy, healthy bodies for active play!</p>
+                    <div class="mt-2.5 flex flex-wrap items-center justify-center gap-2">
+                        <span id="hub-mastery-pill" class="inline-flex items-center gap-1.5 bg-amber-50 border-2 border-amber-200 text-amber-900 text-xs sm:text-sm font-extrabold px-3 py-1 rounded-full">⭐ 0 / 60 Concepts Mastered</span>
+                        <!-- Shown only during non-polluting QA Preview Mode -->
+                        <span id="hub-qa-banner" class="hidden inline-flex items-center gap-1.5 bg-amber-100 border-2 border-amber-400 text-amber-950 text-xs sm:text-sm font-extrabold px-3 py-1 rounded-full">🔍 QA Preview — Progress Not Saved</span>
+                    </div>
+                </div>
+
+                <!-- Level Map Grid (12 Levels = 60 Concepts: Part 1 #1-30 + Part 2 #31-60) -->
+                <div id="map-nodes" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5 relative z-10 w-full"></div>
+
+                <!-- Educator & QA Testing Bar (WCAG AA >= 4.5:1 button contrast) -->
+                <div class="mt-6 w-full bg-white/90 border-2 border-emerald-200 rounded-3xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-md">
+                    <div class="text-xs sm:text-sm font-bold text-slate-700 text-center sm:text-left">
+                        <span class="text-emerald-900 font-extrabold">Kaiako &amp; QA Controls:</span> Preview all 12 levels without altering saved learner stars, or reset progress cleanly.
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-2">
+                        <button id="btn-qa-unlock" type="button" aria-pressed="false" class="game-btn bg-indigo-700 hover:bg-indigo-600 text-white text-xs sm:text-sm font-extrabold px-4 py-2 rounded-full border-2 border-white shadow">🔓 QA: Unlock All (OFF)</button>
+                        <button id="btn-reset-progress" type="button" class="game-btn bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-extrabold px-4 py-2 rounded-full border-2 border-white shadow">🔄 Reset Progress</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LEVEL PLAY SCREEN (320px-SAFE LEFT HEADER + 45svh SCROLL CUSHION)
+         ===================================================================== -->
+    <div id="screen-level" aria-hidden="true" inert class="screen-container slide-out-right absolute inset-0 flex flex-col z-10 pt-20 sm:pt-20 pointer-events-none">
+
+        <!-- Top-Left Navigation & Mastery Stars (capped at max-w-[40%] for >= 36px gap at 320px) -->
+        <div class="absolute top-2 sm:top-4 left-2 sm:left-4 z-50 flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-3 pointer-events-auto max-w-[40%] sm:max-w-[46%]">
+            <button id="btn-back" type="button" class="game-btn bg-rose-600 hover:bg-rose-500 text-white rounded-full px-2.5 py-1 sm:px-6 sm:py-2.5 font-extrabold text-xs sm:text-xl border-2 sm:border-4 border-white whitespace-nowrap shadow-md">⬅️ Map</button>
+            <div id="level-progress" class="bg-white/95 rounded-full px-2 sm:px-4 py-1 sm:py-2 flex items-center gap-0.5 sm:gap-1.5 shadow-md border-2 border-emerald-300 flex-nowrap" aria-label="Level mastery stars"></div>
+        </div>
+
+        <!-- Scrollable Play Area -->
+        <div class="relative flex-1 min-h-0 flex flex-col items-center justify-start px-3 pt-2 sm:px-8 sm:pt-4 overflow-y-auto scroll-area z-10 w-full pointer-events-auto" id="level-playarea">
+            <div class="flex flex-col items-center justify-center w-full relative shrink-0 max-w-4xl mx-auto">
+
+                <!-- Non-polluting QA Preview indicator on Level Screen -->
+                <div id="level-qa-banner" class="hidden bg-amber-100 border-2 border-amber-400 text-amber-950 text-[11px] sm:text-xs font-extrabold px-3 py-0.5 rounded-full mb-2 shadow-sm text-center">
+                    🔍 QA Preview Mode — Test answers will not overwrite saved progress
+                </div>
+
+                <!-- Concept Visibility Badge for Parents & Kaiako -->
+                <div id="concept-badge" class="bg-emerald-100/95 border-2 border-emerald-300 text-emerald-950 text-xs sm:text-sm font-extrabold px-3.5 py-1 rounded-full mb-2.5 shadow-sm text-center max-w-full"></div>
+
+                <!-- Speech Bubble Prompt (Single-bound toggleSpeak listener) -->
+                <div id="instruction-box" data-silent-click="true" role="button" tabindex="0" class="speech-bubble bg-white p-4 sm:p-8 rounded-3xl shadow-xl border-4 sm:border-[6px] border-emerald-200 text-center w-full mb-5 sm:mb-7 transition-all duration-300 z-20 cursor-pointer" title="Tap to listen or stop">
+                    <p id="level-instruction" class="text-lg sm:text-3xl text-slate-800 leading-snug serif-heading"></p>
+                    <p class="text-[11px] sm:text-xs font-bold text-sky-800 mt-1.5">🔊 Tap bubble to listen or pause</p>
+                </div>
+
+                <!-- Native Wildlife Host + Visual Emoji Circle side-by-side on mobile -->
+                <div class="flex items-center justify-center gap-4 sm:gap-8 mb-4 sm:mb-6 z-10">
+                    <div id="level-character" class="transform origin-bottom filter drop-shadow-xl"></div>
+                    <div id="level-visual" class="bg-white/95 p-3 sm:p-6 rounded-full shadow-lg border-4 border-emerald-100 flex items-center justify-center w-20 h-20 sm:w-28 sm:h-28 text-5xl sm:text-7xl animate-pulse-glow" aria-hidden="true"></div>
+                </div>
+            </div>
+
+            <!-- Interactive Mobile Scroll Cue -->
+            <button id="btn-scroll-cue" type="button" class="bg-emerald-100/95 hover:bg-emerald-200 text-emerald-950 text-xs sm:text-sm font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full border border-emerald-300 mb-3 flex items-center gap-1.5 shrink-0 shadow-sm cursor-pointer">
+                <span>↕️</span> Swipe or tap to see all 3 choices
+            </button>
+
+            <!-- Inline Gentle Retry Hint Banner (shown on wrong tap) -->
+            <div id="feedback-hint-banner" role="status" aria-live="polite" class="hidden w-full max-w-3xl mb-3 bg-amber-50 border-4 border-amber-300 text-amber-950 rounded-3xl px-4 py-3 sm:px-6 sm:py-4 text-center shadow-md shrink-0">
+                <p id="feedback-hint-text" class="text-sm sm:text-xl font-extrabold"></p>
+            </div>
+
+            <!-- 3 Shuffled Tactile Pastel Answer Cards -->
+            <div id="level-options" class="flex flex-col w-full max-w-3xl gap-3 sm:gap-4 shrink-0 px-0.5 sm:px-2"></div>
+
+            <!-- Inline Celebration Banner + Big Tactile "Next Discovery!" Button -->
+            <div id="celebration-panel" role="status" aria-live="polite" class="hidden w-full max-w-3xl mt-4 bg-emerald-50 border-4 border-emerald-400 rounded-3xl p-4 sm:p-6 text-center shadow-xl shrink-0">
+                <div class="text-3xl sm:text-4xl mb-1" aria-hidden="true">🎉⭐🍎</div>
+                <p id="celebration-msg" class="text-base sm:text-2xl font-extrabold text-emerald-950 mb-4 leading-snug"></p>
+                <button id="btn-next-question" type="button" class="game-btn animate-next-pulse bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xl sm:text-3xl py-3.5 sm:py-5 px-8 rounded-full border-4 border-white w-full sm:w-auto sm:min-w-[280px] shadow-xl">
+                    Next Discovery! ➡️
+                </button>
+            </div>
+
+            <!-- Mandatory h-[45svh] Smartphone Bottom Scroll Cushion -->
+            <div class="w-full h-[45svh] shrink-0 pointer-events-none" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LEVEL COMPLETE SUCCESS MODAL (Accessible ARIA Dialog)
+         ===================================================================== -->
+    <div id="modal-success" role="dialog" aria-modal="true" aria-labelledby="success-title" class="fixed inset-0 bg-slate-900/60 flex items-center justify-center z-[70] hidden backdrop-blur-md pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-2xl border-8 border-emerald-400 text-center max-w-md w-full transform transition-transform scale-95" id="success-box">
+            <div class="text-7xl mb-4 motion-safe:animate-bounce" aria-hidden="true">🍎</div>
+            <h2 class="text-3xl sm:text-4xl text-emerald-800 mb-3 serif-heading" id="success-title">Ka pai! Kai Star!</h2>
+            <p class="text-lg sm:text-2xl font-bold text-slate-700 mb-6" id="success-msg">You unlocked the next Sports Nutrition &amp; Biochemistry adventure!</p>
+            <button id="btn-next-level" type="button" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xl sm:text-2xl py-4 px-8 rounded-full border-4 border-white w-full shadow-lg">Back to Adventure Map 🗺️</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         GRAND FINALE MODAL (Features Flagship Pīwakawaka)
+         ===================================================================== -->
+    <div id="modal-finale" role="dialog" aria-modal="true" aria-labelledby="finale-title" class="fixed inset-0 bg-slate-900/75 flex items-center justify-center z-[70] hidden backdrop-blur-md pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-2xl border-8 border-emerald-500 text-center max-w-lg w-full transform transition-transform scale-95 relative overflow-hidden" id="finale-box">
+            <div class="absolute inset-0 sanctuary-grid opacity-30 pointer-events-none" aria-hidden="true"></div>
+            <div id="finale-mascot" class="mx-auto mb-2 flex justify-center motion-safe:animate-bounce relative z-10"></div>
+            <div class="text-5xl mb-3 relative z-10" aria-hidden="true">🍎💧🥗🧬👑</div>
+            <!-- Macron-safe pt-1.5 pb-0.5 on gradient h2 -->
+            <h2 id="finale-title" class="text-3xl sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-800 to-sky-800 pt-1.5 pb-0.5 mb-3 relative z-10 serif-heading">Tino Pai Rawa Atu!</h2>
+            <p id="finale-msg" class="text-base sm:text-xl font-bold text-slate-700 mb-6 relative z-10">You completed all 60 Sports Nutrition &amp; Exercise Biochemistry concepts! You know how food powers tiny cells and fuels joyful, healthy movement for life!</p>
+            <button id="btn-finale-map" type="button" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xl sm:text-2xl py-4 px-8 rounded-full border-4 border-white w-full shadow-xl relative z-10">Celebrate on the Map! 🎉</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         EDUCATOR NOTES, ACADEMIC CITATIONS, COVERAGE MATRIX & VOICE SELECTOR
+         ===================================================================== -->
+    <div id="modal-educator" role="dialog" aria-modal="true" aria-labelledby="educator-title" class="fixed inset-0 bg-slate-900/65 flex items-center justify-center z-[80] hidden backdrop-blur-md pointer-events-auto p-3 sm:p-6">
+        <div class="bg-white p-5 sm:p-8 rounded-3xl shadow-2xl border-4 sm:border-8 border-emerald-500 max-w-3xl w-full transform transition-transform scale-95 max-h-[90vh] overflow-y-auto scroll-area relative" id="educator-box">
+            <!-- Quick top-right close control for narrow smartphone scrolling -->
+            <div class="flex items-start justify-between gap-2 mb-4">
+                <h2 id="educator-title" class="text-xl sm:text-3xl text-emerald-900 text-left sm:text-center flex-1 serif-heading">Educator Notes: Journey 4 — Sports Nutrition &amp; Exercise Biochemistry (Ages 4–6)</h2>
+                <button id="btn-close-educator-top" type="button" class="game-btn bg-slate-200 hover:bg-slate-300 text-slate-900 font-extrabold rounded-full w-9 h-9 flex items-center justify-center text-base border-2 border-white shrink-0" title="Close Educator Notes" aria-label="Close Educator Notes">✕</button>
+            </div>
+
+            <!-- Respectful Single-Voice Audio Selector & Test Tool -->
+            <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-4 mb-5">
+                <h3 class="text-lg sm:text-xl text-sky-900 mb-2 serif-heading">🔊 Storytime Voice Selector</h3>
+                <p class="text-xs sm:text-sm font-semibold text-slate-700 mb-3">
+                    Automatically prefers warm female English voices (NZ → AU → GB → US) at a child-centric Storytime Slow cadence (0.76× with 420 ms pauses). Authentic macronised Te Reo Māori and nutrition terms appear cleanly on screen and are spoken naturally in one continuous voice.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
+                    <select id="voice-selector" aria-label="Choose Read Aloud Voice" class="flex-1 rounded-xl border-2 border-sky-300 bg-white px-3 py-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:border-sky-600"></select>
+                    <button id="btn-test-voice" type="button" data-silent-click="true" class="game-btn bg-sky-700 hover:bg-sky-600 text-white font-extrabold text-sm px-4 py-2.5 rounded-xl border-2 border-white shrink-0">🔊 Test Read-Aloud</button>
+                </div>
+            </div>
+
+            <!-- Academic Grounding & 2026-2031 International Authorities Block -->
+            <div class="text-slate-800 space-y-4 mb-5 text-sm sm:text-base font-medium leading-relaxed">
+                <p>
+                    This Gold Master application delivers <strong>60 Internationally Audited, 100% Sport-Agnostic Concepts in Global Sports Nutrition &amp; Exercise Biochemistry (2026–2031)</strong> for Ages 4–6 across four progressive tiers (<em>The Seed</em>, <em>The Sprout</em>, <em>The Stem</em>, and <em>The Bloom</em>): <strong>Part 1 (#1–#30) Exercise Biochemistry — How Food Becomes Cellular Power</strong> and <strong>Part 2 (#31–#60) Applied Sports Nutrition — Fuelling Health, Adaptation &amp; Performance</strong>, connected seamlessly by <strong>Concept #30 (The Internal Bridge)</strong>.
+                </p>
+
+                <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-4 space-y-2">
+                    <h3 class="text-base sm:text-lg text-emerald-950 serif-heading">Pedagogical &amp; Academic Foundations</h3>
+                    <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
+                        <li><strong>Sweller's Cognitive Load Theory (Sweller, 1988; Sweller, van Merriënboer &amp; Paas, 1998, 2019):</strong> Applies the <em>Modality Effect</em> (paired Storytime read-aloud audio + 60 unique iconic visuals), <em>Metaphor-Based Intrinsic Load Reduction</em> (translating cellular digestion, transporters, redox biology, hydration, clean sport, and sustainable plates into concrete, fear-free, body-positive everyday imagery), and <em>Zero-Clutter Extraneous Load Control</em>.</li>
+                        <li><strong>Aotearoa New Zealand Curriculum Alignment:</strong> Grounded in <em>Te Whāriki</em> (Early Childhood Curriculum) and <em>Te Mātaiaho</em> / NZC Phase 1 (Years 0–1) play-based experiential inquiry, <em>Manaakitanga</em> (warm encouragement and food/body positivity), <em>Kaitiakitanga</em> (planet-kind, low-waste kai systems), and shared whānau food heritage.</li>
+                        <li><strong>International Standards &amp; Consensus Alignment (Dec 2026 Audit &amp; 2026–2031 Forecast):</strong> Cross-referenced against <em>OECD</em> (Responsible AI Due Diligence Feb 2026, Agri-Food AI &amp; Privacy in AI Oct 2026), <em>World Bank</em> (Food &amp; Nutrition Security Update Jun 2026 &amp; Global DPI May 2026), <em>WEF</em> (Global Food Security Oct 2026), <em>UNESCO</em> (Bioethics &amp; Food Literacy), <em>United Nations</em> (WHO 2025–2026 UPF Clarity, FAO <em>Healthy Diets for All</em> &amp; DIAAS, Codex Alimentarius, UNFCCC / EAT-Lancet, UN CRPD), plus <em>IOC</em> (REDs &amp; Supplements), <em>ACSM-AND-DC</em>, <em>ISSN</em> (2025 Omega-3, 2025 Weight-Cut, Feb 2026 Antioxidants), <em>AIS</em> (ABCD Framework &amp; Fortified-Food Report), <em>SDA</em>, <em>PINES</em>, <em>WADA</em> (2027 Prohibited List &amp; M2 IV Rules), <em>Sport Integrity Commission Te Kahu Raunui</em>, the <em>EU AI Act</em>, and human-metabolism hubs (Maastricht, McMaster, ACU, LJMU, Massey University, and University of Otago).</li>
+                    </ul>
+                </div>
+
+                <!-- Internal Bridge, 12 Global Gaps & Scientific Restraint Box -->
+                <div class="bg-indigo-50 border-2 border-indigo-200 rounded-2xl p-4 space-y-1.5 text-xs sm:text-sm">
+                    <h3 class="text-base sm:text-lg text-indigo-950 serif-heading">Internal Bridge (#30), 12 Global Gaps Closed &amp; Scientific Restraint</h3>
+                    <p><strong>Internal Bridge &amp; 12 Gaps Closed:</strong> Concept <code>#30</code> bridges cellular chemistry directly onto the everyday plate while closing Part 1 gaps (<code>BC1–BC6</code>: chrononutrition, CGM limits, 2026 redox spectrum &amp; omega-3, multi-omics bioethics, microbiome boundaries, microfluidic sweat-ion &amp; Para metabolism) and Part 2 gaps (<code>SN1–SN6</code>: Para/SCI nutrition, WHO/FAO UPF nuance &amp; Codex safety, sustainable food-cost equity, WADA 2027 peptides/CBD/IV/fortified-food contamination, weight-cut/TRE/GLP-1 guardrails, and Nutrition IT anti-obsession governance).</p>
+                    <p><strong>2026–2031 Scientific Restraint Applied:</strong> Explicitly protects children and families from nutrition hype—commercial DNA-diet and stool-test prescriptions lack clinical standardisation (<code>#2</code>, <code>#28</code>), wearable CGMs measure lagged interstitial fluid without non-diabetic athletic benchmarks (<code>#3</code>, <code>#4</code>), high-dose isolated antioxidant pills can blunt adaptation (<code>#27</code>), and AI diet apps remain strictly secondary to accredited human dietitians and joyful, guilt-free eating (<code>#33</code>, <code>#59</code>).</p>
+                </div>
+
+                <!-- Verified Domain Coverage Matrix (Exact Totals: 10+10+10+10+10+10 = 60) -->
+                <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-4">
+                    <h3 class="text-base sm:text-lg text-slate-900 mb-2 serif-heading">Verified Domain Coverage Matrix (30 + 30 = 60 Concepts, 0 Overlap)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold text-slate-700">
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Part 1 • Digestion, Clocks, Carbs &amp; Glycogen (#1–10): <span class="text-emerald-800">10</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Part 1 • Protein Turnover, Lipids &amp; Membranes (#11–20): <span class="text-emerald-800">10</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Part 1 • Micronutrients, Redox, Microbiome &amp; Bridge (#21–30): <span class="text-emerald-800">10</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Part 2 • Energy Availability, Plates &amp; Macronutrients (#31–40): <span class="text-emerald-800">10</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Part 2 • Hydration Systems, Iron, Bone, Gut &amp; Safety (#41–50): <span class="text-emerald-800">10</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Part 2 • Clean Sport, WADA 2027, Lifecycle &amp; Kai Agency (#51–60): <span class="text-emerald-800">10</span></div>
+                    </div>
+                </div>
+
+                <!-- Technical, Privacy & Offline Kura Disclosure -->
+                <div class="bg-amber-50/80 border-2 border-amber-200 rounded-2xl p-3.5 text-xs font-semibold text-slate-700">
+                    <strong class="text-amber-950">Privacy &amp; Kura Deployment Note:</strong> Zero personal information (PII), accounts, or tracking cookies are collected; mastery stars are saved locally on this device only. Styling, fonts, and synthesized audio load via live HTTPS CDNs (Tailwind CSS, Google Fonts <em>Lora</em>/<em>Inter</em>, Tone.js); an active internet connection is required on first load unless cached by the school browser.
+                </div>
+            </div>
+
+            <button id="btn-close-educator" type="button" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xl py-3.5 px-8 rounded-full border-4 border-white w-full text-center shadow-lg">Ka pai! Close Notes</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         CUSTOM INLINE RESET CONFIRMATION MODAL (Zero confirm() / alert())
+         ===================================================================== -->
+    <div id="modal-reset-confirm" role="dialog" aria-modal="true" aria-labelledby="reset-title" class="fixed inset-0 bg-slate-900/65 flex items-center justify-center z-[90] hidden backdrop-blur-sm pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-8 rounded-3xl shadow-2xl border-[6px] border-rose-300 text-center max-w-sm w-full">
+            <div class="text-5xl mb-3" aria-hidden="true">🔄</div>
+            <h2 id="reset-title" class="text-2xl text-slate-900 mb-2 serif-heading">Start Fresh?</h2>
+            <p class="text-sm sm:text-base font-semibold text-slate-600 mb-6">This will reset all earned stars and lock levels back to Level 1 so a new child can begin from the start.</p>
+            <div class="flex gap-3">
+                <button id="btn-cancel-reset" type="button" class="game-btn flex-1 bg-slate-200 hover:bg-slate-300 text-slate-900 font-extrabold py-3 rounded-full border-2 border-white">Cancel</button>
+                <button id="btn-confirm-reset" type="button" class="game-btn flex-1 bg-rose-600 hover:bg-rose-500 text-white font-extrabold py-3 rounded-full border-2 border-white">Yes, Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* =====================================================================
+           1. SAFE TIMER MANAGER (Zero Orphaned Timers Across Screen Switches)
+           ===================================================================== */
+        const TimerManager = {
+            activeTimers: new Set(),
+            schedule(callback, delayMs) {
+                const id = window.setTimeout(() => {
+                    this.activeTimers.delete(id);
+                    try { callback(); } catch (err) { console.error('Safe timer callback error:', err); }
+                }, delayMs);
+                this.activeTimers.add(id);
+                return id;
+            },
+            clearAll() {
+                this.activeTimers.forEach(id => window.clearTimeout(id));
+                this.activeTimers.clear();
+            }
+        };
+
+        /* =====================================================================
+           2. UNBIASED FISHER-YATES ARRAY SHUFFLE (True Uniform Randomness)
+           ===================================================================== */
+        function shuffleArray(items) {
+            const arr = items.slice();
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                const tmp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = tmp;
+            }
+            return arr;
+        }
+
+        /* =====================================================================
+           3. WCAG 2.1 AA MODAL MANAGER (Strict Focus Trap via Background inert
+              + Initial Focus on Open + Focus Restoration to Opener on Close)
+           ===================================================================== */
+        const ModalManager = {
+            lastFocusedEl: null,
+
+            setBackgroundInert(isInert) {
+                const topBar = document.getElementById('top-controls-bar');
+                const hubEl = document.getElementById('screen-hub');
+                const levelEl = document.getElementById('screen-level');
+                if (topBar) {
+                    topBar.inert = isInert;
+                    topBar.setAttribute('aria-hidden', String(isInert));
+                }
+                if (isInert) {
+                    if (hubEl) {
+                        hubEl.inert = true;
+                        hubEl.setAttribute('aria-hidden', 'true');
+                    }
+                    if (levelEl) {
+                        levelEl.inert = true;
+                        levelEl.setAttribute('aria-hidden', 'true');
+                    }
+                } else {
+                    setActiveScreen(GameState.currentScreen);
+                }
+            },
+
+            open(modalId, boxId, focusBtnId) {
+                this.lastFocusedEl = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+                const modal = document.getElementById(modalId);
+                const box = boxId ? document.getElementById(boxId) : null;
+                if (!modal) return;
+                this.setBackgroundInert(true);
+                modal.classList.remove('hidden');
+                TimerManager.schedule(() => {
+                    if (modal.classList.contains('hidden')) return;
+                    if (box) box.classList.remove('scale-95');
+                    const focusBtn = focusBtnId ? document.getElementById(focusBtnId) : null;
+                    if (focusBtn) focusBtn.focus();
+                }, 20);
+            },
+
+            close(modalId, boxId, restoreFocus = true) {
+                const modal = document.getElementById(modalId);
+                const box = boxId ? document.getElementById(boxId) : null;
+                if (box) box.classList.add('scale-95');
+                if (modal) modal.classList.add('hidden');
+                this.setBackgroundInert(false);
+                if (restoreFocus && this.lastFocusedEl && typeof this.lastFocusedEl.focus === 'function') {
+                    try { this.lastFocusedEl.focus(); } catch (_) {}
+                }
+                this.lastFocusedEl = null;
+            }
+        };
+
+        /* =====================================================================
+           4. JOURNEY 4: 60 GLOBAL CONCEPTS CURRICULUM (12 LEVELS x 5 = 60)
+              - Part 1 (#1–30): Exercise Biochemistry (How Food Becomes Power)
+              - Internal Bridge (#30): From Molecular Pathways to the Plate
+              - Part 2 (#31–60): Applied Sports Nutrition (Health & Fuelling)
+              - 100% Sport-Agnostic | Closes all 12 Global Gaps (BC1–6, SN1–6)
+              - QATP Certified (Phases 0–8): 9–12w prompts, 10–12w balanced
+                options, zero punctuation cueing, 60/60 unique visualEmoji
+           ===================================================================== */
+        const allLevelsData = [
+            /* ===============================================================
+               PART 1: EXERCISE BIOCHEMISTRY (#1–#30 | Levels 1–6)
+               =============================================================== */
+            {
+                id: 1,
+                inCore60: true,
+                tier: 'The Seed',
+                title: '1. Seed: Tummy Power Basics',
+                icon: '🍎',
+                subject: 'Part 1: Digestion, Bioavailability, Body Clocks, Muscle Gates & Flex Fuel',
+                characterId: 'svg-piwakawaka',
+                questions: [
+                    {
+                        conceptNumber: 1,
+                        conceptName: 'Mechanical & Enzymatic Digestion',
+                        instruction: 'How do chewing teeth and tummy helpers turn lunch into energy?',
+                        visualEmoji: '🍎',
+                        options: [
+                            'Chewing and gentle tummy helpers break food into tiny power pieces!',
+                            'Whole crunchy apples roll straight down into your bouncy bright sneakers!',
+                            'Your tummy hides warm noodles inside tiny pockets behind both ears!'
+                        ],
+                        correctAnswer: 'Chewing and gentle tummy helpers break food into tiny power pieces!',
+                        hint: 'Ooh, almost! Good chewing and gentle tummy helpers break crunchy food into tiny nutrients your cells can sip!',
+                        successMsg: 'Ka pai! Chewing well and tummy helpers turn big bites of whole food into tiny building blocks of energy!'
+                    },
+                    {
+                        conceptNumber: 2,
+                        conceptName: 'Intestinal Nutrient Transport, Bioavailability & Precision Bioethics',
+                        instruction: 'How do nutrients enter blood, and can DNA guesses pick lunch?',
+                        visualEmoji: '🧬',
+                        options: [
+                            'Tiny tummy gates carry whole-food nutrients, while DNA tests cannot guess!',
+                            'Fancy mail-order DNA swabs magically choose every single yummy sandwich filling!',
+                            'Your tummy mails tiny carrots by paper aeroplane to your elbows!'
+                        ],
+                        correctAnswer: 'Tiny tummy gates carry whole-food nutrients, while DNA tests cannot guess!',
+                        hint: 'Good try! Tiny tummy transporters carry nutrients from whole foods best, and commercial DNA-diet guesses are not proven!',
+                        successMsg: 'Awesome! Real whole foods absorb wonderfully through tummy gates, while private body data stays safe from DNA gimmicks!'
+                    },
+                    {
+                        conceptNumber: 3,
+                        conceptName: 'Glycaemic Response, Circadian Clocks & Interstitial CGM Limits',
+                        instruction: 'How do body clocks manage meal energy, and do sensors know all?',
+                        visualEmoji: '⏰',
+                        options: [
+                            'Body clocks balance blood energy naturally, while skin sensors lag behind!',
+                            'Tiny shiny skin patches always know the exact secret to running!',
+                            'Your liver rings a loud brass dinner bell whenever clouds pass!'
+                        ],
+                        correctAnswer: 'Body clocks balance blood energy naturally, while skin sensors lag behind!',
+                        hint: 'Nearly! Body clocks guide insulin and fuel smoothly by daytime rhythms, and wearable sugar patches lag behind real blood!',
+                        successMsg: 'Tino pai! Eating in rhythm with your daytime body clock helps fuel flow smoothly without needing wearable sugar patches!'
+                    },
+                    {
+                        conceptNumber: 4,
+                        conceptName: 'Contraction-Mediated Glucose Uptake (GLUT4) vs. Blood Glucose Flux',
+                        instruction: 'What happens to tiny muscle doors when active bodies start moving?',
+                        visualEmoji: '🚪',
+                        options: [
+                            'Moving muscles open special fuel doors automatically so energy rushes inside!',
+                            'Working legs lock every tiny door tight until bedtime stories begin!',
+                            'A wearable arm sticker counts every sweet drop entering your calves!'
+                        ],
+                        correctAnswer: 'Moving muscles open special fuel doors automatically so energy rushes inside!',
+                        hint: 'Almost! Active muscles pop open special little doorways all by themselves to pull fuel straight inside for movement!',
+                        successMsg: 'Ka pai! Moving muscles open their own little fuel gates directly, faster than any skin sensor could ever see!'
+                    },
+                    {
+                        conceptNumber: 5,
+                        conceptName: 'Metabolic Flexibility & Chrono-Metabolic Substrate Rhythms',
+                        instruction: 'How do clever cells switch fuels from gentle walking to zooming?',
+                        visualEmoji: '🔄',
+                        options: [
+                            'Cells smoothly swap steady fat and fast carbs with daytime rhythms!',
+                            'Muscles only ever use one sticky purple fuel for every move!',
+                            'Legs have to stop completely and wait for a fuel truck!'
+                        ],
+                        correctAnswer: 'Cells smoothly swap steady fat and fast carbs with daytime rhythms!',
+                        hint: 'Ooh, close! Flexible cells smoothly shift from gentle slow fuel to fast zoom fuel as movement speeds up!',
+                        successMsg: 'Brilliant! Metabolic flexibility lets your cells switch smoothly between steady fuel and fast fuel all day long!'
+                    }
+                ]
+            },
+            {
+                id: 2,
+                inCore60: true,
+                tier: 'The Seed',
+                title: '2. Seed: Smart Carb Fuel',
+                icon: '🍚',
+                subject: 'Part 1: Simple & Slow Carbs, Fuel Tanks, Spark Paths, Twin Doors & Fast Refill',
+                characterId: 'svg-kekeno',
+                questions: [
+                    {
+                        conceptNumber: 6,
+                        conceptName: 'Monosaccharides, Disaccharides & Starches',
+                        instruction: 'How are sweet fruit sugars different from cosy oat starches?',
+                        visualEmoji: '🍠',
+                        options: [
+                            'Short fruit sugars give quick zip while long oat chains last!',
+                            'Sweet juicy berries turn into bouncy green springs inside your knees!',
+                            'Warm bowls of oats make your elbows whistle silly marching songs!'
+                        ],
+                        correctAnswer: 'Short fruit sugars give quick zip while long oat chains last!',
+                        hint: 'Good try! Short sugar chains absorb super fast for quick zip, while longer grain and root starches give steady power!',
+                        successMsg: 'Ka pai! Short fruit sugars give quick sparkle while long whole-grain and root starches keep energy cruising!'
+                    },
+                    {
+                        conceptNumber: 7,
+                        conceptName: 'Muscle & Liver Glycogen Storage Chemistry (Adaptive Muscle Mass)',
+                        instruction: 'Where do bodies tuck extra energy away for busy play later?',
+                        visualEmoji: '🔋',
+                        options: [
+                            'Muscles and liver pack water-rich fuel batteries sized to every body!',
+                            'Extra sandwich energy gets taped neatly underneath your fuzzy woollen hat!',
+                            'Every single person has the exact same giant battery box inside!'
+                        ],
+                        correctAnswer: 'Muscles and liver pack water-rich fuel batteries sized to every body!',
+                        hint: 'Nearly! Muscles and liver store neat fuel chains with water—and tank sizes naturally vary for adaptive and wheelchair bodies too!',
+                        successMsg: 'Awesome! Liver and muscle fuel batteries store clean energy with water, uniquely tailored to every body\'s active muscles!'
+                    },
+                    {
+                        conceptNumber: 8,
+                        conceptName: 'Glycolytic & Oxidative Carbohydrate Pathways',
+                        instruction: 'How do tiny cells turn simple sugar into bright movement power?',
+                        visualEmoji: '⚡',
+                        options: [
+                            'Cells split sugar quickly and spin it with oxygen for power!',
+                            'Tiny glowing fireflies pedal wooden tricycles around your cosy warm socks!',
+                            'Sugar cubes bounce off elbows until sneakers light up like lanterns!'
+                        ],
+                        correctAnswer: 'Cells split sugar quickly and spin it with oxygen for power!',
+                        hint: 'Almost! Inside every cell, sugar splits neatly and joins fresh oxygen in tiny power stations to create energy!',
+                        successMsg: 'Tino pai! Cells split carbohydrate energy and spin it with oxygen to power smooth, bright active play!'
+                    },
+                    {
+                        conceptNumber: 9,
+                        conceptName: 'Multiple-Transportable Carbohydrates (SGLT1 & GLUT5)',
+                        instruction: 'Why does pairing two gentle fruit fuels help busy tummies?',
+                        visualEmoji: '🍊',
+                        options: [
+                            'Two different tummy doors let extra fuel enter smoothly without jams!',
+                            'Because noisy traffic lights inside knees turn orange slices into bubbles!',
+                            'One giant crowded hallway always moves speedy energy twice as fast!'
+                        ],
+                        correctAnswer: 'Two different tummy doors let extra fuel enter smoothly without jams!',
+                        hint: 'Ooh, close! Opening two separate little tummy doors at once lets energy glide in happily without tummy traffic jams!',
+                        successMsg: 'Ka pai! Using two friendly tummy doorways together lets energy travel smoothly into your body during long active days!'
+                    },
+                    {
+                        conceptNumber: 10,
+                        conceptName: 'Glycogen Resynthesis Kinetics & Enzyme Activity',
+                        instruction: 'Why do tired muscles soak up snacks fast right after play?',
+                        visualEmoji: '🧽',
+                        options: [
+                            'Active muscles stay wide open like happy sponges ready to refill!',
+                            'Because sneakers grow shiny vacuum noses after jumping on soft grass!',
+                            'Tired muscles shut every door tight for three whole sleepy days!'
+                        ],
+                        correctAnswer: 'Active muscles stay wide open like happy sponges ready to refill!',
+                        hint: 'Good thinking! Right after big play, muscle doors and builder helpers stay switched on to soak fresh fuel right back in!',
+                        successMsg: 'Brilliant! Right after big play, muscles act like happy sponges soaking up fresh whole-food fuel super quickly!'
+                    }
+                ]
+            },
+            {
+                id: 3,
+                inCore60: true,
+                tier: 'The Sprout',
+                title: '3. Sprout: Protein Builders',
+                icon: '🧱',
+                subject: 'Part 1: Essential Blocks, Spark Button, Daily Repair, Tendon Glue & Fuel Balance',
+                characterId: 'svg-kiwi',
+                questions: [
+                    {
+                        conceptNumber: 11,
+                        conceptName: 'Essential Amino Acids & Protein Quality (FAO DIAAS)',
+                        instruction: 'Why do growing bodies need nine special protein blocks from food?',
+                        visualEmoji: '🧱',
+                        options: [
+                            'Our bodies cannot make them, so wholesome foods supply easy-to-absorb blocks!',
+                            'Because colourful plastic toy bricks dissolve neatly inside warm tomato soup!',
+                            'Only one single mystery food on Earth contains helpful building blocks!'
+                        ],
+                        correctAnswer: 'Our bodies cannot make them, so wholesome foods supply easy-to-absorb blocks!',
+                        hint: 'Ooh, close! Nine essential building blocks must come from foods—like dairy, eggs, fish, or smartly paired beans and grains!',
+                        successMsg: 'Ka pai! Quality animal and blended-plant foods give your body all nine essential building blocks that absorb cleanly!'
+                    },
+                    {
+                        conceptNumber: 12,
+                        conceptName: 'The Leucine Trigger & mTORC1 Signalling',
+                        instruction: 'What special helper inside protein foods starts fresh muscle building?',
+                        visualEmoji: '🔑',
+                        options: [
+                            'A tiny spark key switches muscle cells on to build strong!',
+                            'Tapping three wooden spoons gently against your lunchbox lid starts growth!',
+                            'Singing loud lullabies to broccoli florets makes shoulders sprout shiny wings!'
+                        ],
+                        correctAnswer: 'A tiny spark key switches muscle cells on to build strong!',
+                        hint: 'Good try! One special protein block acts like a little spark key that switches muscle repair right on!',
+                        successMsg: 'Awesome! That special protein spark key turns on your muscle builders whenever you enjoy a balanced meal!'
+                    },
+                    {
+                        conceptNumber: 13,
+                        conceptName: 'Muscle Protein Synthesis vs. Breakdown (MPS / MPB)',
+                        instruction: 'How do busy muscles stay sturdy through active play every day?',
+                        visualEmoji: '🛠️',
+                        options: [
+                            'Muscles constantly renew, and active play plus protein tips repair positive!',
+                            'Once muscles finish growing on Tuesday, they stay frozen like statues!',
+                            'Skipping lunch teaches tired arms how to repair themselves with moonbeams!'
+                        ],
+                        correctAnswer: 'Muscles constantly renew, and active play plus protein tips repair positive!',
+                        hint: 'Nearly! Muscles gently wear down and rebuild every single day—so movement paired with good protein keeps rebuilding ahead!',
+                        successMsg: 'Tino pai! Pairing joyful movement with steady protein meals helps muscles rebuild stronger every single day!'
+                    },
+                    {
+                        conceptNumber: 14,
+                        conceptName: 'Collagen & Connective-Tissue Amino Acid Biochemistry',
+                        instruction: 'What yummy helpers support stretchy tendons, bouncy joints, and skin?',
+                        visualEmoji: '🪢',
+                        options: [
+                            'Special protein strands paired with bright vitamin C build sturdy ropes!',
+                            'Wrapping bright coloured yarn around shiny shoelaces strengthens ankles from outside!',
+                            'Eating shiny silver pebbles turns stretchy knees into bouncy rubber balls!'
+                        ],
+                        correctAnswer: 'Special protein strands paired with bright vitamin C build sturdy ropes!',
+                        hint: 'Almost! Connective-tissue protein blocks plus bright vitamin C from fruit and veggies help build strong, springy tendons!',
+                        successMsg: 'Ka pai! Special builder blocks working with vitamin C keep tendons, ligaments, and skin super sturdy and resilient!'
+                    },
+                    {
+                        conceptNumber: 15,
+                        conceptName: 'Amino Acid Oxidation & Nitrogen Balance',
+                        instruction: 'What happens if bodies run too low on everyday fuel foods?',
+                        visualEmoji: '⚖️',
+                        options: [
+                            'Cells burn muscle builders for energy instead of keeping them repairing!',
+                            'Empty tummies start blowing giant glittery soap bubbles out of noses!',
+                            'Muscles borrow spare peanut butter sandwiches from friendly passing garden snails!'
+                        ],
+                        correctAnswer: 'Cells burn muscle builders for energy instead of keeping them repairing!',
+                        hint: 'Ooh, close! Eating enough everyday carbs and total food lets protein stay focused on its special building job!',
+                        successMsg: 'Brilliant! Eating plenty of balanced energy foods protects your precious protein builders so they can keep repairing you!'
+                    }
+                ]
+            },
+            {
+                id: 4,
+                inCore60: true,
+                tier: 'The Sprout',
+                title: '4. Sprout: Healthy Fats & Cells',
+                icon: '🥑',
+                subject: 'Part 1: Steady Fuel, Shuttle Helpers, Local Drops, Omega Shields & High-Speed Limits',
+                characterId: 'svg-kereru',
+                questions: [
+                    {
+                        conceptNumber: 16,
+                        conceptName: 'Lipolysis & Fatty Acid Mobilisation',
+                        instruction: 'How does steady stored energy travel toward busy moving muscles?',
+                        visualEmoji: '🚚',
+                        options: [
+                            'Helpful blood ferries gently carry tiny fat droplets to working muscles!',
+                            'Tiny purple submarines sail crunchy crackers across puddles inside your shoes!',
+                            'Friendly garden butterflies drop shiny butter pats onto your knees!'
+                        ],
+                        correctAnswer: 'Helpful blood ferries gently carry tiny fat droplets to working muscles!',
+                        hint: 'Good try! Natural body signals release stored fat droplets and float them safely through blood toward working muscles!',
+                        successMsg: 'Ka pai! Gentle carrier helpers ferry steady fat energy smoothly through your bloodstream to fuel long, happy play!'
+                    },
+                    {
+                        conceptNumber: 17,
+                        conceptName: 'Beta-Oxidation & Carnitine Transport',
+                        instruction: 'How do long fat fuels enter tiny cell power stations?',
+                        visualEmoji: '🚂',
+                        options: [
+                            'A friendly shuttle helper guides fat inside to make steady energy!',
+                            'Fat droplets knock politely wearing tiny velvet top hats and monocles!',
+                            'You must hop sideways twenty times to shake fat into cells!'
+                        ],
+                        correctAnswer: 'A friendly shuttle helper guides fat inside to make steady energy!',
+                        hint: 'Nearly! A special shuttle carries fatty fuels across the cell power-station wall to release big, steady pools of energy!',
+                        successMsg: 'Awesome! Your cell shuttle guides healthy fat fuels inside to create long-lasting, steady aerobic power!'
+                    },
+                    {
+                        conceptNumber: 18,
+                        conceptName: 'Intramuscular Triglycerides (IMTG)',
+                        instruction: 'Why do endurance muscles keep tiny fat droplets parked right inside?',
+                        visualEmoji: '🫧',
+                        options: [
+                            'Local droplets sit beside power stations for ready, steady aerobic fuel!',
+                            'So tired legs can blow shiny iridescent bubbles during long walks!',
+                            'Because slippery jelly beans hide inside knees waiting for sunny picnics!'
+                        ],
+                        correctAnswer: 'Local droplets sit beside power stations for ready, steady aerobic fuel!',
+                        hint: 'Almost! Parking tiny energy droplets right beside muscle power stations gives steady movers instant local aerobic fuel!',
+                        successMsg: 'Tino pai! Active muscles cleverly park tiny local fuel droplets right next to their power stations for smooth endurance!'
+                    },
+                    {
+                        conceptNumber: 19,
+                        conceptName: 'Cell Membrane Phospholipids & Omega-3 Biochemistry (2025 ISSN)',
+                        instruction: 'How do healthy omega-3 fats from fish or algae help cells?',
+                        visualEmoji: '🐟',
+                        options: [
+                            'They keep muscle and brain cell coats smooth, bendy, and calm!',
+                            'They turn crispy carrot sticks into tiny silver whistling river fish!',
+                            'They glue both elbows together so dancing looks like penguin waddles!'
+                        ],
+                        correctAnswer: 'They keep muscle and brain cell coats smooth, bendy, and calm!',
+                        hint: 'Ooh, close! Omega-3 fats from oily fish, walnuts, or algae build flexible cell coats that help muscles and brains communicate!',
+                        successMsg: 'Ka pai! Healthy omega-3 fats weave right into cell coats to keep nerves, brains, and muscles smooth and resilient!'
+                    },
+                    {
+                        conceptNumber: 20,
+                        conceptName: 'Ketogenesis & Exogenous vs. Endogenous Ketones',
+                        instruction: 'Can skipping all carb foods beat normal balanced carbs for speed?',
+                        visualEmoji: '🚀',
+                        options: [
+                            'No, fast active play still runs quickest with steady carbohydrate foods!',
+                            'Yes, skipping every fruit and oat makes sneakers shoot glowing sparks!',
+                            'Magic fizzy lemon potions replace every balanced lunch for zooming fast!'
+                        ],
+                        correctAnswer: 'No, fast active play still runs quickest with steady carbohydrate foods!',
+                        hint: 'Good thinking! Backup ketone fuels help during very low carbs, yet science shows balanced carbs still win for fast play!',
+                        successMsg: 'Brilliant! Healthy carbs remain the fastest high-gear fuel for lively movement, so growing kids never skip them!'
+                    }
+                ]
+            },
+            {
+                id: 5,
+                inCore60: true,
+                tier: 'The Sprout',
+                title: '5. Sprout: Tiny Mighty Helpers',
+                icon: '✨',
+                subject: 'Part 1: B-Vitamin Helpers, Iron Carriers, Sunny Bones, Sweat Salts & Acid Buffers',
+                characterId: 'svg-kea',
+                questions: [
+                    {
+                        conceptNumber: 21,
+                        conceptName: 'B-Vitamins as Metabolic Coenzymes',
+                        instruction: 'How do tiny B-vitamins in whole foods help unlock energy?',
+                        visualEmoji: '✨',
+                        options: [
+                            'They act like helper keys unlocking energy already inside your meals!',
+                            'One single tiny vitamin sparkles louder than eating three hearty meals!',
+                            'B-vitamins fly around kitchens painting bright stripes onto sleepy bananas!'
+                        ],
+                        correctAnswer: 'They act like helper keys unlocking energy already inside your meals!',
+                        hint: 'Ooh, close! B-vitamins are not fuel by themselves—they are tiny helper keys that unlock energy from the food you eat!',
+                        successMsg: 'Ka pai! B-vitamins in whole grains, eggs, beans, and veggies help your cells unlock energy cleanly!'
+                    },
+                    {
+                        conceptNumber: 22,
+                        conceptName: 'Iron, Ferritin, Hepcidin & Precision Screening Chemistry',
+                        instruction: 'How does iron help blood carry oxygen, and who checks levels?',
+                        visualEmoji: '🧲',
+                        options: [
+                            'Iron holds oxygen inside blood, and real clinical checks confirm stores!',
+                            'Eating shiny tin spoons makes knees stick straight to metal slides!',
+                            'An online mystery quiz guesses your exact iron without doctor checks!'
+                        ],
+                        correctAnswer: 'Iron holds oxygen inside blood, and real clinical checks confirm stores!',
+                        hint: 'Good try! Iron carries fresh oxygen to muscles—and real doctor blood checks always beat guesswork before ever taking pills!',
+                        successMsg: 'Awesome! Iron acts like a tiny oxygen magnet in blood, and kind clinical checks keep iron levels safe and bright!'
+                    },
+                    {
+                        conceptNumber: 23,
+                        conceptName: 'Vitamin D, Calcium & Adaptive Bone Mineralisation Chemistry',
+                        instruction: 'How do sunny vitamin D and calcium help every body\'s bones?',
+                        visualEmoji: '☀️',
+                        options: [
+                            'Vitamin D helps calcium strengthen bones, especially for indoor or wheelchair movers!',
+                            'Staring into dusty cupboards turns tall socks into shiny chalk pillars!',
+                            'Only outdoor runners ever need strong calcium and sunny vitamin D!'
+                        ],
+                        correctAnswer: 'Vitamin D helps calcium strengthen bones, especially for indoor or wheelchair movers!',
+                        hint: 'Nearly! Active vitamin D opens the door for calcium to strengthen bones—super important during winter, indoor blocks, or seated play!',
+                        successMsg: 'Tino pai! Safe sunshine, vitamin D, and calcium work together to keep bones sturdy for every active and adaptive mover!'
+                    },
+                    {
+                        conceptNumber: 24,
+                        conceptName: 'Electrolytes, Osmolality & Microfluidic Sweat-Ion Chemistry',
+                        instruction: 'Why do tiny mineral salts like sodium matter when we sweat?',
+                        visualEmoji: '🧂',
+                        options: [
+                            'Minerals balance body water and nerves, sometimes measured by sweat patches!',
+                            'Sprinkling salty popcorn onto shoelaces keeps puddles away from muddy fields!',
+                            'Sweat only carries bright rainbow sparkles and zero tiny mineral salts!'
+                        ],
+                        correctAnswer: 'Minerals balance body water and nerves, sometimes measured by sweat patches!',
+                        hint: 'Almost! Electrolytes like sodium and potassium keep body fluids balanced and nerves zippy—and gentle science patches can even measure them!',
+                        successMsg: 'Ka pai! Tiny mineral salts balance water inside cells and keep muscle messages firing smoothly on warm active days!'
+                    },
+                    {
+                        conceptNumber: 25,
+                        conceptName: 'Acid-Base Buffering & Hydrogen Ion Balance',
+                        instruction: 'How do cells stay comfy when super-fast play makes muscles tingle?',
+                        visualEmoji: '🧪',
+                        options: [
+                            'Natural inner sponges soak up extra acid so muscles keep working!',
+                            'Drinking giant bowls of soapy bubbles washes tingling right off toes!',
+                            'Shaking both mittens wildly makes sour acid jump into nearby trees!'
+                        ],
+                        correctAnswer: 'Natural inner sponges soak up extra acid so muscles keep working!',
+                        hint: 'Ooh, close! Built-in cell buffers act like gentle sponges soaking up extra acid during super-speedy bursts!',
+                        successMsg: 'Brilliant! Clever inner buffers defend your cell balance so muscles stay comfy during exciting speedy bursts!'
+                    }
+                ]
+            },
+            {
+                id: 6,
+                inCore60: true,
+                tier: 'The Sprout',
+                title: '6. Sprout: Signals & The Bridge',
+                icon: '🌉',
+                subject: 'Part 1: Power Factories, Inner Shields, Tummy Friends, Hormone Care & Plate Bridge',
+                characterId: 'svg-whio',
+                questions: [
+                    {
+                        conceptNumber: 26,
+                        conceptName: 'Energy Sensors: AMPK & PGC-1α Biogenesis',
+                        instruction: 'What clever signal tells cells to build even more power stations?',
+                        visualEmoji: '🏭',
+                        options: [
+                            'Active play flips cell sensors that grow extra shiny power factories!',
+                            'Holding a shiny magnifying glass over lunchbox crackers builds giant factories!',
+                            'Sitting completely still for ten days doubles tiny engines inside calves!'
+                        ],
+                        correctAnswer: 'Active play flips cell sensors that grow extra shiny power factories!',
+                        hint: 'Good try! When you move energetically, tiny fuel sensors inside cells send a message to build even more power stations!',
+                        successMsg: 'Ka pai! Joyful movement wakes up smart cell sensors that grow bigger, brighter energy factories inside your muscles!'
+                    },
+                    {
+                        conceptNumber: 27,
+                        conceptName: 'Exercise-Induced ROS, Redox Spectrum & Endogenous Antioxidants',
+                        instruction: 'Do colourful berries or giant vitamin pills better support inner shields?',
+                        visualEmoji: '🫐',
+                        options: [
+                            'Colourful whole berries help your inner shield without blocking helpful signals!',
+                            'Swallowing giant mega-vitamin jars every morning builds superhero titanium elbows!',
+                            'Tiny sparks from active play are always bad and need mega-pills!'
+                        ],
+                        correctAnswer: 'Colourful whole berries help your inner shield without blocking helpful signals!',
+                        hint: 'Nearly! Mild activity sparks actually teach your body to grow its own strong shield, while whole fruits support you gently!',
+                        successMsg: 'Awesome! Colourful berries and veggies support your natural inner shield without giant pills blocking helpful growth signals!'
+                    },
+                    {
+                        conceptNumber: 28,
+                        conceptName: 'The Gut Microbiome, SCFAs & Strain-Specific Evidence Boundaries',
+                        instruction: 'How do friendly tummy microbes help you, and are stool tests magic?',
+                        visualEmoji: '🦠',
+                        options: [
+                            'Plant fibres feed friendly tummy helpers, and stool tests cannot prescribe!',
+                            'Fancy mail-order poop tests magically write the perfect sandwich recipe forever!',
+                            'Friendly tummy helpers only eat shiny glass marbles and cotton clouds!'
+                        ],
+                        correctAnswer: 'Plant fibres feed friendly tummy helpers, and stool tests cannot prescribe!',
+                        hint: 'Almost! Crunchy fruits, veggies, oats, and beans feed helpful tummy microbes—while commercial stool-test meal plans are not yet proven!',
+                        successMsg: 'Tino pai! Eating plenty of colourful plant foods feeds happy tummy helpers that protect your gut and health!'
+                    },
+                    {
+                        conceptNumber: 29,
+                        conceptName: 'Endocrine Energy Availability & Molecular Pathways',
+                        instruction: 'What happens inside your body if you do not eat enough?',
+                        visualEmoji: '📡',
+                        options: [
+                            'Your clever brain dims growth and bone signals to save fuel!',
+                            'Empty tummies make glowing rainbow rockets shoot smoothly from both shoes!',
+                            'Your body invents free endless snacks out of crisp morning sunshine!'
+                        ],
+                        correctAnswer: 'Your clever brain dims growth and bone signals to save fuel!',
+                        hint: 'Ooh, close! When fuel runs too low for too long, your protective brain turns down growth and bone helpers to conserve energy!',
+                        successMsg: 'Ka pai! Eating enough yummy food every day keeps your brain, bones, and growing body signals shining bright!'
+                    },
+                    {
+                        conceptNumber: 30,
+                        conceptName: 'The Bridge: From Molecular Pathways to the Athlete\'s Plate ★ Bridge',
+                        instruction: 'How do we bridge all this tiny cell science onto plates?',
+                        visualEmoji: '🌉',
+                        options: [
+                            'Turn cell chemistry into simple, colourful, everyday whole-food meals with care!',
+                            'Bring three giant buzzing lab microscopes to every sunny picnic table!',
+                            'Only eat plain grey science pellets measured with tiny silver tweezers!'
+                        ],
+                        correctAnswer: 'Turn cell chemistry into simple, colourful, everyday whole-food meals with care!',
+                        hint: 'Good thinking! Concept 30 is our big bridge—all that wonderful cell science comes alive through simple, joyful everyday kai!',
+                        successMsg: 'Brilliant! You crossed the Bridge from Part 1 to Part 2—now let\'s turn cell power into joyful everyday kai!'
+                    }
+                ]
+            },
+
+            /* ===============================================================
+               PART 2: APPLIED SPORTS NUTRITION (#31–#60 | Levels 7–12)
+               =============================================================== */
+            {
+                id: 7,
+                inCore60: true,
+                tier: 'The Stem',
+                title: '7. Stem: Everyday Energy Plate',
+                icon: '🍽️',
+                subject: 'Part 2: Fair Food Energy, Enough Fuel, Match-Day Scaling, Rainbow Plates & Whole-Food First',
+                characterId: 'svg-tui',
+                questions: [
+                    {
+                        conceptNumber: 31,
+                        conceptName: 'Total Daily Energy Expenditure (TDEE), Energy Balance & Food-Cost Equity',
+                        instruction: 'Do healthy active meals need expensive fancy groceries to fuel well?',
+                        visualEmoji: '🛒',
+                        options: [
+                            'No, budget-friendly oats, eggs, beans, rice, and seasonal veggies fuel well!',
+                            'Only golden crystal berries flown from distant castles give real energy!',
+                            'Plain everyday supermarket staples never help growing kids play super strong!'
+                        ],
+                        correctAnswer: 'No, budget-friendly oats, eggs, beans, rice, and seasonal veggies fuel well!',
+                        hint: 'Ooh, close! Affordable everyday staples like oats, lentils, rice, eggs, and seasonal fruit fuel growing bodies amazingly well!',
+                        successMsg: 'Ka pai! Simple, affordable everyday staples give every family worldwide wonderful energy for growth and active play!'
+                    },
+                    {
+                        conceptNumber: 32,
+                        conceptName: 'Energy Availability (EA), Preventing REDs, TRE & Para-Athlete Calibration',
+                        instruction: 'Should growing active kids skip breakfast or fast for long hours?',
+                        visualEmoji: '⛽',
+                        options: [
+                            'No, regular meals protect every growing and adaptive body from low fuel!',
+                            'Yes, skipping sunny breakfast makes school backpacks float like helium balloons!',
+                            'Long fasting hours fill tired growing legs with extra sparkly bounce!'
+                        ],
+                        correctAnswer: 'No, regular meals protect every growing and adaptive body from low fuel!',
+                        hint: 'Good try! Skipping meals or strict fasting windows can accidentally cut needed fuel—regular meals keep every body thriving!',
+                        successMsg: 'Awesome! Eating regular, nourishing meals keeps energy availability bright for every growing, active, and adaptive body!'
+                    },
+                    {
+                        conceptNumber: 33,
+                        conceptName: 'Periodised Nutrition ("Fuel for the Work Required") & Digital-Tool Guardrails',
+                        instruction: 'How do smart plates shift on big active days versus calm days?',
+                        visualEmoji: '📊',
+                        options: [
+                            'Add extra energy foods on busy days, guided by real people!',
+                            'Let a bossy phone robot lock the fridge on quiet Sundays!',
+                            'Eat the exact same tiny cracker whether resting or exploring mountains!'
+                        ],
+                        correctAnswer: 'Add extra energy foods on busy days, guided by real people!',
+                        hint: 'Nearly! Matching extra grain and fruit fuel to bigger active days feels great—with kind parents and dietitians guiding over AI apps!',
+                        successMsg: 'Tino pai! Scaling meal energy smoothly to match busy or calm days—guided by caring humans—keeps fuelling simple!'
+                    },
+                    {
+                        conceptNumber: 34,
+                        conceptName: 'Building the Everyday Performance Plate (Planetary Health & DPI Access)',
+                        instruction: 'What makes a free, simple, planet-kind everyday plate look super balanced?',
+                        visualEmoji: '🍽️',
+                        options: [
+                            'Whole grains, quality protein, colourful plants, good fats, and zero waste!',
+                            'Only one giant mountain of sparkling rainbow sprinkles on blue plates!',
+                            'Paying for pricey secret apps before looking at your dinner plate!'
+                        ],
+                        correctAnswer: 'Whole grains, quality protein, colourful plants, good fats, and zero waste!',
+                        hint: 'Almost! An easy visual plate—balancing grains, protein, colourful veggies, and healthy fats with low waste—works freely everywhere!',
+                        successMsg: 'Ka pai! A colourful, low-waste visual plate fuels active kids wonderfully while caring kindly for our planet!'
+                    },
+                    {
+                        conceptNumber: 35,
+                        conceptName: 'Whole-Food First Philosophy & WHO/FAO Ultra-Processed Food (UPF) Nuance',
+                        instruction: 'How should we view whole foods versus handy active snack foods?',
+                        visualEmoji: '🥦',
+                        options: [
+                            'Choose whole foods most days, without fearing helpful snacks when needed!',
+                            'Run screaming in terror if anyone opens a handy sports snack!',
+                            'Only eat neon fizzy lollies for breakfast, lunch, and cosy supper!'
+                        ],
+                        correctAnswer: 'Choose whole foods most days, without fearing helpful snacks when needed!',
+                        hint: 'Ooh, close! Anchor everyday eating in yummy whole foods while understanding that purposeful sports snacks are handy tools—zero food fear!',
+                        successMsg: 'Brilliant! Whole foods come first every day, and calm smart choices build lifelong health without fear or rigid rules!'
+                    }
+                ]
+            },
+            {
+                id: 8,
+                inCore60: true,
+                tier: 'The Stem',
+                title: '8. Stem: Smart Meal Building',
+                icon: '🥗',
+                subject: 'Part 2: Carb Scaling, Even Protein, Good Fats, Planet Plants & Happy Fibre',
+                characterId: 'svg-ruru',
+                questions: [
+                    {
+                        conceptNumber: 36,
+                        conceptName: 'Daily Carbohydrate Targets by Workload',
+                        instruction: 'Are carbohydrate foods like rice, bread, and fruit "good" or "bad"?',
+                        visualEmoji: '🍚',
+                        options: [
+                            'They are helpful energy foods scaled smoothly to how much you move!',
+                            'All yummy warm rice and apples are sneaky naughty villain foods!',
+                            'You must hide fluffy pita bread inside closets on sunny weekends!'
+                        ],
+                        correctAnswer: 'They are helpful energy foods scaled smoothly to how much you move!',
+                        hint: 'Good try! Foods are not "naughty"—carbohydrate foods are wonderful fuel scaled thoughtfully to every person\'s daily movement!',
+                        successMsg: 'Ka pai! Scaling wholesome carbs to match daily movement—without scary "good or bad" food labels—makes fuelling joyful!'
+                    },
+                    {
+                        conceptNumber: 37,
+                        conceptName: 'Daily Protein Distribution, Timing & Tissue-Integrity Architecture',
+                        instruction: 'What is the smartest way to spread protein meals across days?',
+                        visualEmoji: '🥚',
+                        options: [
+                            'Enjoy steady protein at every meal to support muscles and skin!',
+                            'Skip protein all day, then swallow one giant omelette at midnight!',
+                            'Only eat fluffy protein snacks while standing on your left tiptoe!'
+                        ],
+                        correctAnswer: 'Enjoy steady protein at every meal to support muscles and skin!',
+                        hint: 'Nearly! Spreading quality protein evenly across breakfast, lunch, dinner, and snacks repairs muscles and keeps skin super healthy!',
+                        successMsg: 'Awesome! Spreading tasty protein foods evenly across your day keeps growing muscles and healthy skin strong for every mover!'
+                    },
+                    {
+                        conceptNumber: 38,
+                        conceptName: 'Dietary Fats & Essential Fatty Acid Adequacy',
+                        instruction: 'Why should active meals always include healthy fats like avocado?',
+                        visualEmoji: '🥑',
+                        options: [
+                            'Good fats support healthy hormones and help absorb sunny fat-soluble vitamins!',
+                            'Cutting out every drop of olive oil makes sneakers bounce higher!',
+                            'Avocado slices paint shiny neon polka dots onto wooden dining chairs!'
+                        ],
+                        correctAnswer: 'Good fats support healthy hormones and help absorb sunny fat-soluble vitamins!',
+                        hint: 'Almost! Healthy fats in olive oil, nuts, seeds, avocado, and oily fish keep hormones happy and unlock vitamins A, D, E, and K!',
+                        successMsg: 'Tino pai! Including tasty unsaturated fats every day supports happy hormones, sharp brains, and vitamin absorption!'
+                    },
+                    {
+                        conceptNumber: 39,
+                        conceptName: 'Plant-Forward, Vegetarian/Vegan & Sustainable Performance Planning',
+                        instruction: 'Can plant-forward or veggie meals fuel strong, planet-kind active bodies?',
+                        visualEmoji: '🌱',
+                        options: [
+                            'Yes, by pairing beans, grains, nuts, and checking key helpers like B12!',
+                            'No, green beans and lentils only ever fuel sleepy garden worms!',
+                            'Eating only plain wet lettuce leaves supplies every single growing nutrient!'
+                        ],
+                        correctAnswer: 'Yes, by pairing beans, grains, nuts, and checking key helpers like B12!',
+                        hint: 'Ooh, close! Smart plant-forward eating pairs complementary plant proteins and keeps an eye on iron, B12, zinc, calcium, and omega-3s!',
+                        successMsg: 'Ka pai! Well-planned plant-forward meals fuel active bodies brilliantly while treading lightly on our shared planet!'
+                    },
+                    {
+                        conceptNumber: 40,
+                        conceptName: 'Dietary Fibre Timing, Gut Comfort & Adaptive Bowel Calibration',
+                        instruction: 'When is the comfiest time for big crunchy high-fibre bean bowls?',
+                        visualEmoji: '🥣',
+                        options: [
+                            'Enjoy plenty daily with water, and pick lighter snacks before big play!',
+                            'Gobble three giant spicy bean bowls one minute before fast sprinting!',
+                            'Never eat crunchy fruit or veggies on any sunny day ever!'
+                        ],
+                        correctAnswer: 'Enjoy plenty daily with water, and pick lighter snacks before big play!',
+                        hint: 'Good thinking! Daily fibre plus water keeps tummies—including adaptive neurogenic tummies—happy, while lighter snacks feel comfy right before big play!',
+                        successMsg: 'Brilliant! Abundant daily fibre paired with water—and gentle lighter bites right before big movement—keeps every tummy comfy!'
+                    }
+                ]
+            },
+            {
+                id: 9,
+                inCore60: true,
+                tier: 'The Stem',
+                title: '9. Stem: Smart Hydration',
+                icon: '💧',
+                subject: 'Part 2: Calm Sipping, Sweat Patches, WUT Check, Oral-First Rules & Safe Salt Balance',
+                characterId: 'svg-takahe',
+                questions: [
+                    {
+                        conceptNumber: 41,
+                        conceptName: 'Baseline Euhydration & Daily Hydration Habits',
+                        instruction: 'What is the calmest way to stay happily hydrated all day?',
+                        visualEmoji: '💧',
+                        options: [
+                            'Take steady water sips alongside meals and play throughout the day!',
+                            'Forget water all morning, then chug two giant buckets at bedtime!',
+                            'Splash cold tap water onto your elbows hoping skin drinks it!'
+                        ],
+                        correctAnswer: 'Take steady water sips alongside meals and play throughout the day!',
+                        hint: 'Ooh, close! Pairing calm water sips with meals and play keeps your body water balanced effortlessly all day!',
+                        successMsg: 'Ka pai! Steady sips of fresh water alongside meals and playtime keep brains bright and bodies comfy!'
+                    },
+                    {
+                        conceptNumber: 42,
+                        conceptName: 'Sweat-Rate, Sweat-Sodium Profiling, Biosensors & Data Sovereignty',
+                        instruction: 'Do all movers sweat alike, and who owns wearable sweat data?',
+                        visualEmoji: '🩹',
+                        options: [
+                            'Every body sweats uniquely, and personal sweat-sensor data always belongs to you!',
+                            'Every child sweats the exact same spoonful on every cloudy day!',
+                            'Strangers online may trade your private sweat patch stats for stickers!'
+                        ],
+                        correctAnswer: 'Every body sweats uniquely, and personal sweat-sensor data always belongs to you!',
+                        hint: 'Good try! Everyone—including adaptive Para movers—sweats differently, and privacy rules guarantee your body data stays strictly yours!',
+                        successMsg: 'Awesome! Respecting unique sweat needs—and keeping personal sensor data private—makes personalised hydration safe and fair!'
+                    },
+                    {
+                        conceptNumber: 43,
+                        conceptName: 'Practical Hydration Monitoring (WUT Method)',
+                        instruction: 'What easy, free morning check shows if you drank enough water?',
+                        visualEmoji: '🍋',
+                        options: [
+                            'Steady weight, pale lemonade-coloured wee, and calm thirst show happy hydration!',
+                            'Bright neon glow-in-the-dark wee means you drank five snowy lakes!',
+                            'Measuring your tall ears with a wooden ruler shows water balance!'
+                        ],
+                        correctAnswer: 'Steady weight, pale lemonade-coloured wee, and calm thirst show happy hydration!',
+                        hint: 'Nearly! The simple free WUT check—steady Weight, pale-straw Urine, and calm Thirst—tracks hydration without any fuss!',
+                        successMsg: 'Tino pai! Pale lemonade-coloured wee and calm thirst are super easy, free clues that your water tank is happy!'
+                    },
+                    {
+                        conceptNumber: 44,
+                        conceptName: 'Beverage Composition, Electrolyte Strategy & Oral-First Rules (WADA IV)',
+                        instruction: 'What is the safest, cleanest way to hydrate for active days?',
+                        visualEmoji: '🥤',
+                        options: [
+                            'Drink plain water or needed electrolyte sips by mouth, never unnecessary drips!',
+                            'Line up for fancy shiny clinic IV drips after playground tag!',
+                            'Drink sticky bubbly fizzy drinks instead of water at every meal!'
+                        ],
+                        correctAnswer: 'Drink plain water or needed electrolyte sips by mouth, never unnecessary drips!',
+                        hint: 'Almost! Drinking water—and electrolyte drinks only during long hot play—is safest, and clean-sport rules forbid non-medical IV drips!',
+                        successMsg: 'Ka pai! Oral hydration with fresh water comes first—and clean-sport rules protect everyone from unnecessary clinic drips!'
+                    },
+                    {
+                        conceptNumber: 45,
+                        conceptName: 'Preventing Exercise-Associated Hyponatraemia (EAH)',
+                        instruction: 'Why should movers drink sensibly to thirst instead of forcing water?',
+                        visualEmoji: '🌊',
+                        options: [
+                            'Forcing way too much plain water washes out needed body salt!',
+                            'Drinking sensible sips turns fluffy white clouds into salty ocean waves!',
+                            'Drinking ten giant jugs nonstop makes knees float up to ceilings!'
+                        ],
+                        correctAnswer: 'Forcing way too much plain water washes out needed body salt!',
+                        hint: 'Ooh, close! Drinking plain water way faster than you sweat dilutes vital sodium—so drinking sensibly to thirst keeps brains safe!',
+                        successMsg: 'Brilliant! Listening calmly to thirst and balancing water with salty snacks keeps your brain and cells wonderfully safe!'
+                    }
+                ]
+            },
+            {
+                id: 10,
+                inCore60: true,
+                tier: 'The Stem',
+                title: '10. Stem: Immunity & Kitchen Skills',
+                icon: '🛡️',
+                subject: 'Part 2: Iron Pairing, Strong Bones, Gut Practice, Berry Shields & Safe Cooking',
+                characterId: 'svg-kakapo',
+                questions: [
+                    {
+                        conceptNumber: 46,
+                        conceptName: 'Iron Status, Clinical Screening & Absorption Pairing',
+                        instruction: 'What yummy fruit partner helps tummies soak up iron from meals?',
+                        visualEmoji: '🍓',
+                        options: [
+                            'Bright vitamin C fruits like strawberries or oranges boost iron absorption!',
+                            'Dipping crunchy leafy greens into lukewarm soapy bubble water boosts iron!',
+                            'Swallowing random iron tablets without asking a doctor first helps best!'
+                        ],
+                        correctAnswer: 'Bright vitamin C fruits like strawberries or oranges boost iron absorption!',
+                        hint: 'Good try! Pairing iron-rich foods with juicy vitamin C fruit helps tummies absorb iron—and doctors always check before any supplement!',
+                        successMsg: 'Ka pai! Pairing iron foods with bright vitamin C fruit is a tasty kitchen trick that keeps iron stores humming!'
+                    },
+                    {
+                        conceptNumber: 47,
+                        conceptName: 'Bone Health Nutrition (Calcium, Vitamin D & Energy Adequacy)',
+                        instruction: 'What three daily friends build lifelong super-strong growing bones?',
+                        visualEmoji: '🥛',
+                        options: [
+                            'Enough daily food, calcium-rich dairy or fortified plants, and safe sunshine!',
+                            'Skipping warm dinner while wearing shiny cardboard armour on both shins!',
+                            'Drinking only frosty ice cubes inside a dark cupboard all winter!'
+                        ],
+                        correctAnswer: 'Enough daily food, calcium-rich dairy or fortified plants, and safe sunshine!',
+                        hint: 'Nearly! Strong growing bones love plenty of daily energy, calcium foods like milk or fortified soy, and safe sunshine vitamin D!',
+                        successMsg: 'Awesome! Plenty of daily kai, calcium-rich foods, and safe sunshine build sturdy, happy bones for your whole life!'
+                    },
+                    {
+                        conceptNumber: 48,
+                        conceptName: 'Training the Gut for Carbohydrate & Fluid Tolerance',
+                        instruction: 'How can active movers help tummies feel comfy with travel snacks?',
+                        visualEmoji: '🍌',
+                        options: [
+                            'Practise familiar snacks and water sips calmly during ordinary practice weeks!',
+                            'Try a brand-new mysterious spicy jelly for the first time suddenly!',
+                            'Never drink a single drop until big busy weekend events arrive!'
+                        ],
+                        correctAnswer: 'Practise familiar snacks and water sips calmly during ordinary practice weeks!',
+                        hint: 'Almost! Just like practising catching, rehearsing familiar fruits, drinks, or purposeful sports snacks ahead of time keeps tummies happy!',
+                        successMsg: 'Tino pai! Practising familiar snacks and sips calmly on normal days trains your tummy to feel super comfortable!'
+                    },
+                    {
+                        conceptNumber: 49,
+                        conceptName: 'Nutritional Immunology, Polyphenols & Strain-Specific Probiotics',
+                        instruction: 'How do tasty colourful meals protect your germ shield while travelling?',
+                        visualEmoji: '🛡️',
+                        options: [
+                            'Enough carbs, rainbow berries, clean hands, and doctor-advised helpful probiotics!',
+                            'Skipping crunchy meals so pesky sneezy bugs forget where kitchens live!',
+                            'Wearing bright purple swimming flippers onto every bumpy team bus ride!'
+                        ],
+                        correctAnswer: 'Enough carbs, rainbow berries, clean hands, and doctor-advised helpful probiotics!',
+                        hint: 'Ooh, close! Enough energy, rainbow fruits and veggies, clean hands, and clinically guided probiotics keep your germ shield sturdy!',
+                        successMsg: 'Ka pai! Colourful whole foods, steady energy, and clean hands keep your natural germ shield glowing strong!'
+                    },
+                    {
+                        conceptNumber: 50,
+                        conceptName: 'Codex Food Safety, Allergen Literacy, Kitchen Skills & Travel Nutrition',
+                        instruction: 'Why is learning simple safe cooking and allergy checking a superpower?',
+                        visualEmoji: '🧑‍🍳',
+                        options: [
+                            'Clean hands, chilled food, checked allergens, and simple cooking protect everyone!',
+                            'Leaving warm creamy yoghurt sitting in hot sunshine makes snacks safer!',
+                            'Ignoring allergy labels adds surprise confetti inside every friend\'s lunchbox!'
+                        ],
+                        correctAnswer: 'Clean hands, chilled food, checked allergens, and simple cooking protect everyone!',
+                        hint: 'Good thinking! Washing hands, chilling food safely, reading allergy labels, and cooking simple meals with zero waste protect whānau everywhere!',
+                        successMsg: 'Brilliant! Safe kitchen skills, checking allergies carefully, and wasting less food give you a joyful superpower for life!'
+                    }
+                ]
+            },
+            {
+                id: 11,
+                inCore60: true,
+                tier: 'The Bloom',
+                title: '11. Bloom: Clean Sport Choices',
+                icon: '🏅',
+                subject: 'Part 2: Safe Food Test, Adult-Only Aids, Doctor-Checked Needs, Checked Labels & Clean Pride',
+                characterId: 'svg-piwakawaka',
+                questions: [
+                    {
+                        conceptNumber: 51,
+                        conceptName: 'The AIS ABCD Supplement Evidence Framework',
+                        instruction: 'What three wise questions check any sports powder or special bar?',
+                        visualEmoji: '📋',
+                        options: [
+                            'Is it safe, is it allowed, and does real science agree?',
+                            'Does the shiny wrapper sparkle with lightning bolts and cartoon tigers?',
+                            'Did a noisy stranger online promise magical giant bouncy jumps overnight?'
+                        ],
+                        correctAnswer: 'Is it safe, is it allowed, and does real science agree?',
+                        hint: 'Ooh, close! Scientists use three golden questions for every supplement: Is it safe? Is it permitted? Does real evidence prove it works?',
+                        successMsg: 'Ka pai! Asking whether something is safe, allowed, and backed by real science protects your body every single time!'
+                    },
+                    {
+                        conceptNumber: 52,
+                        conceptName: 'Evidence-Based Ergogenic Aids (Mechanism, Context & Age Boundaries)',
+                        instruction: 'Do growing kids and young teens need adult sports performance powders?',
+                        visualEmoji: '🚸',
+                        options: [
+                            'No, growing bodies thrive best on whole foods, water, and sleep!',
+                            'Yes, four-year-olds need fizzy grown-up coffee mugs before playground tag!',
+                            'Special sparkly adult tubs help tiny shoes tie themselves twice faster!'
+                        ],
+                        correctAnswer: 'No, growing bodies thrive best on whole foods, water, and sleep!',
+                        hint: 'Good try! A small list of tested aids exists for some adult athletes, while growing kids shine brightest on real food, water, and sleep!',
+                        successMsg: 'Awesome! Real whole food, fresh water, and cosy sleep are the safest, strongest performance boosters for growing kids!'
+                    },
+                    {
+                        conceptNumber: 53,
+                        conceptName: 'Medical Supplements for Verified Deficiencies (Rejecting IV Drips)',
+                        instruction: 'When should anyone take medical vitamins like iron or vitamin D?',
+                        visualEmoji: '🩺',
+                        options: [
+                            'Only when doctor blood tests confirm need, rejecting trendy clinic drips!',
+                            'Whenever a bright glowing social-media ad sells fancy vitamin drips!',
+                            'Every chilly Tuesday morning by guessing from random fortune cookie slips!'
+                        ],
+                        correctAnswer: 'Only when doctor blood tests confirm need, rejecting trendy clinic drips!',
+                        hint: 'Nearly! Medical nutrients are only for doctor-confirmed shortages—and clean-sport rules say no to unvalidated commercial IV vitamin drips!',
+                        successMsg: 'Tino pai! Real doctors and dietitians guide medical vitamins only when blood tests show a real need—never trendy drips!'
+                    },
+                    {
+                        conceptNumber: 54,
+                        conceptName: 'Contamination Risk: Unapproved Peptides, CBD, Fortified Foods & Batch Testing',
+                        instruction: 'Why avoid unlabelled online powders, mystery drops, or unchecked fortified bars?',
+                        visualEmoji: '🔍',
+                        options: [
+                            'Unchecked items can hide banned mistakes, so trusted batch-tested ticks matter!',
+                            'Because unlabelled mystery tubs always turn tasty milkshakes into frog soup!',
+                            'Every single bar sold online is automatically checked by friendly fairies!'
+                        ],
+                        correctAnswer: 'Unchecked items can hide banned mistakes, so trusted batch-tested ticks matter!',
+                        hint: 'Almost! Unregulated powders, peptides, mystery oils, and even some protein-fortified foods can carry hidden risks—always check trusted testing ticks!',
+                        successMsg: 'Ka pai! Choosing whole foods first—and insisting on trusted independent batch testing for any adult product—keeps sport clean and safe!'
+                    },
+                    {
+                        conceptNumber: 55,
+                        conceptName: 'Strict Liability, WADA 2027 Code & Clean-Sport Nutrition Integrity',
+                        instruction: 'How do clean-sport champions stay proud and safe with medicines?',
+                        visualEmoji: '🏅',
+                        options: [
+                            'Check medicines with trusted adults and fuel proudly with real kai!',
+                            'Borrow mystery pills from teammates without ever asking parents or doctors!',
+                            'Hide bright medicine labels underneath fluffy pillows before sunny game days!'
+                        ],
+                        correctAnswer: 'Check medicines with trusted adults and fuel proudly with real kai!',
+                        hint: 'Ooh, close! Clean-sport rules mean everyone checks medicines carefully with parents and doctors, while building strength honestly on whole food!',
+                        successMsg: 'Brilliant! Checking medicines carefully and fuelling proudly with wholesome kai protects clean-sport integrity everywhere!'
+                    }
+                ]
+            },
+            {
+                id: 12,
+                inCore60: true,
+                tier: 'The Bloom',
+                title: '12. Bloom: Joyful Kai for Life!',
+                icon: '🌿',
+                subject: 'Part 2: Growing Strong, Every Body Included, Kind Body Care, Happy Eating & Shared Kai',
+                characterId: 'svg-kakapo',
+                questions: [
+                    {
+                        conceptNumber: 56,
+                        conceptName: 'Growing-Body & Youth Athlete Nutrition',
+                        instruction: 'Why should growing kids never go on strict grown-up shrinking diets?',
+                        visualEmoji: '🌻',
+                        options: [
+                            'Growing bones, tall bodies, and bright brains need plenty of nourishment!',
+                            'Because strict tiny diets make shiny red raincoats shrink in sunshine!',
+                            'Skipping nourishing snacks helps young trees grow twice taller overnight!'
+                        ],
+                        correctAnswer: 'Growing bones, tall bodies, and bright brains need plenty of nourishment!',
+                        hint: 'Good try! Growing taller, building strong bones, and learning at kura take plenty of nourishing kai—never restrictive diets!',
+                        successMsg: 'Ka pai! Growing bodies deserve generous, colourful kai every single day to grow tall, sturdy, and bright!'
+                    },
+                    {
+                        conceptNumber: 57,
+                        conceptName: 'Inclusive Lifecycle Nutrition: Female & Para-Athlete Profiles',
+                        instruction: 'How does caring sports nutrition support girls, women, and adaptive movers?',
+                        visualEmoji: '🌈',
+                        options: [
+                            'Tailor energy, iron, bone, and comfort care respectfully to every body!',
+                            'Force every single person on Earth onto one stiff copycat lunchbox!',
+                            'Keep nutrition care secret so nobody asks kind questions about health!'
+                        ],
+                        correctAnswer: 'Tailor energy, iron, bone, and comfort care respectfully to every body!',
+                        hint: 'Nearly! Inclusive nutrition celebrates every unique body across all life stages and abilities with open, respectful, stigma-free care!',
+                        successMsg: 'Awesome! Respectful, tailored kai care honours girls, women, and Para-athletes across every exciting stage of life!'
+                    },
+                    {
+                        conceptNumber: 58,
+                        conceptName: 'Ethical Body Composition, Rapid Weight-Cut Hazards & GLP-1 Guardrails',
+                        instruction: 'Is shrinking fast by skipping water or misusing adult medicines safe?',
+                        visualEmoji: '💛',
+                        options: [
+                            'No, unsafe fast shrinking hurts strength, and every body deserves kindness!',
+                            'Yes, skipping water in heavy jumpers makes smiling athletes super bouncy!',
+                            'Borrowing adult weight medicines makes playground swings fly past tall clouds!'
+                        ],
+                        correctAnswer: 'No, unsafe fast shrinking hurts strength, and every body deserves kindness!',
+                        hint: 'Almost! Rapid dehydration cuts and misusing adult medicines harm growing muscles and hearts—healthy bodies come in wonderful shapes!',
+                        successMsg: 'Tino pai! Every healthy body shape deserves respect and kindness—never risky water cuts or unprescribed medicines!'
+                    },
+                    {
+                        conceptNumber: 59,
+                        conceptName: 'Positive Relationship With Food & Algorithmic Diet-App Safeguarding',
+                        instruction: 'What builds a happy, relaxed relationship with eating every day?',
+                        visualEmoji: '😊',
+                        options: [
+                            'Enjoy flexible, guilt-free meals with whānau, not obsessive calorie-counting apps!',
+                            'Let a noisy AI chatbot scold you for eating birthday cake!',
+                            'Count every tiny sesame seed on toasted bread with worried frowns!'
+                        ],
+                        correctAnswer: 'Enjoy flexible, guilt-free meals with whānau, not obsessive calorie-counting apps!',
+                        hint: 'Ooh, close! Joyful, flexible eating without guilt—protected from bossy calorie apps or chatbots—keeps hearts and minds happy!',
+                        successMsg: 'Ka pai! Food is for nourishment, smiles, and celebration—free from guilt, food fear, or bossy diet apps!'
+                    },
+                    {
+                        conceptNumber: 60,
+                        conceptName: 'Cultural Kai, Sustainable Food Systems & Lifelong Nutritional Agency',
+                        instruction: 'What makes shared whānau kai the greatest treasure for life?',
+                        visualEmoji: '🌿',
+                        options: [
+                            'Cultural kai, local planet-kind food, and trusted dietitians nourish lifelong joy!',
+                            'Eating alone in total silence from grey plastic tubes every evening!',
+                            'Throwing fresh seasonal garden veggies away before anyone can taste them!'
+                        ],
+                        correctAnswer: 'Cultural kai, local planet-kind food, and trusted dietitians nourish lifelong joy!',
+                        hint: 'You built all 59 steps for this! Sharing cultural whānau kai, caring for Earth, and trusting kind dietitians fuels lifelong joy!',
+                        successMsg: 'Tino pai rawa atu! Shared cultural kai, planet-kind food choices, and joyful eating will nourish your whole bright life!'
+                    }
+                ]
+            }
+        ];
+
+        /* =====================================================================
+           5. DYNAMIC CURRICULUM HELPER (Zero Hardcoded 10/12/50/60 Caps)
+              - Scales automatically to whatever levels exist in allLevelsData
+           ===================================================================== */
+        const CurriculumHelper = {
+            mode: 'global60',
+
+            getActiveLevels() {
+                return allLevelsData.filter(lvl => lvl.inCore60);
+            },
+
+            getAllConceptSet() {
+                const valid = new Set();
+                allLevelsData.forEach(lvl => {
+                    lvl.questions.forEach(q => valid.add(q.conceptNumber));
+                });
+                return valid;
+            },
+
+            getActiveConceptSet() {
+                const active = new Set();
+                this.getActiveLevels().forEach(lvl => {
+                    lvl.questions.forEach(q => active.add(q.conceptNumber));
+                });
+                return active;
+            },
+
+            getTotalActiveConcepts() {
+                return this.getActiveLevels().reduce((sum, lvl) => sum + lvl.questions.length, 0);
+            },
+
+            getMaxLevelId() {
+                const levels = this.getActiveLevels();
+                return levels.length > 0 ? levels[levels.length - 1].id : 1;
+            },
+
+            getNextLevelId(currentId) {
+                const levels = this.getActiveLevels();
+                const idx = levels.findIndex(l => l.id === currentId);
+                return (idx >= 0 && idx < levels.length - 1) ? levels[idx + 1].id : null;
+            }
+        };
+
+        /* =====================================================================
+           6. GAME STATE & NON-POLLUTING QA PREVIEW PERSISTENCE
+              - Unique per-subject STORAGE_KEY for Journey 4
+              - QA Preview answers stay isolated in qaMasteredConcepts
+           ===================================================================== */
+        const STORAGE_KEY = 'piwakawaka_sports_nutrition_j4_v1';
+
+        const GameState = {
+            unlockedLevel: 1,
+            qaUnlockAll: false,
+            masteredConcepts: new Set(),
+            qaMasteredConcepts: new Set(),
+            currentLevelObj: null,
+            currentScreen: 'hub',
+            currentQuestionIndex: 0,
+            questionSolved: false,
+            isAdvancing: false,
+
+            isConceptMastered(conceptNumber) {
+                return this.masteredConcepts.has(conceptNumber) ||
+                    (this.qaUnlockAll && this.qaMasteredConcepts.has(conceptNumber));
+            },
+
+            getActiveMasteredCount() {
+                const activeSet = CurriculumHelper.getActiveConceptSet();
+                let count = 0;
+                activeSet.forEach(num => {
+                    if (this.masteredConcepts.has(num)) count++;
+                });
+                return count;
+            },
+
+            load() {
+                try {
+                    const raw = window.localStorage.getItem(STORAGE_KEY);
+                    if (!raw) return;
+                    const parsed = JSON.parse(raw);
+                    if (!parsed || typeof parsed !== 'object') return;
+                    const maxPossibleLevel = allLevelsData.reduce((m, l) => Math.max(m, l.id), 1);
+                    if (Number.isInteger(parsed.unlockedLevel) && parsed.unlockedLevel >= 1 && parsed.unlockedLevel <= maxPossibleLevel) {
+                        this.unlockedLevel = parsed.unlockedLevel;
+                    }
+                    const validConcepts = CurriculumHelper.getAllConceptSet();
+                    if (Array.isArray(parsed.masteredConcepts)) {
+                        this.masteredConcepts = new Set(
+                            parsed.masteredConcepts.filter(n => validConcepts.has(n))
+                        );
+                    }
+                } catch (err) {
+                    // Storage may be restricted in sandboxed iFrames; fail gracefully
+                }
+            },
+
+            save() {
+                // Hard guard: never overwrite real learner progress while QA Preview Mode is active
+                if (this.qaUnlockAll) return;
+                try {
+                    window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+                        unlockedLevel: this.unlockedLevel,
+                        masteredConcepts: Array.from(this.masteredConcepts)
+                    }));
+                } catch (err) {
+                    // Ignore quota or sandboxed storage errors gracefully
+                }
+            },
+
+            reset() {
+                this.unlockedLevel = 1;
+                this.qaUnlockAll = false;
+                this.masteredConcepts.clear();
+                this.qaMasteredConcepts.clear();
+                this.save();
+            }
+        };
+
+        /* =====================================================================
+           7. DECOUPLED TONE.JS SOUND MANAGER (SFX Default ON, Music Default OFF)
+           ===================================================================== */
+        const SoundManager = {
+            isSfxEnabled: true,
+            isMusicPlaying: false,
+            initialized: false,
+            bgMusic: null,
+            bgParts: [],
+            uiSynth: null,
+            fxSynth: null,
+            errorSynth: null,
+
+            async ensureReady() {
+                if (typeof Tone === 'undefined') return false;
+                try {
+                    if (Tone.context && Tone.context.state !== 'running') {
+                        await Tone.start();
+                    }
+                    if (!this.initialized) {
+                        this.initSynths();
+                    }
+                    return true;
+                } catch (err) {
+                    return false;
+                }
+            },
+
+            initSynths() {
+                try {
+                    this.uiSynth = new Tone.Synth({
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.01, decay: 0.08, sustain: 0, release: 0.08 }
+                    }).toDestination();
+                    this.uiSynth.volume.value = -14;
+
+                    this.fxSynth = new Tone.PolySynth(Tone.Synth, {
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.03, decay: 0.25, sustain: 0.18, release: 0.8 }
+                    }).toDestination();
+                    this.fxSynth.volume.value = -10;
+
+                    this.errorSynth = new Tone.MembraneSynth({
+                        pitchDecay: 0.05,
+                        octaves: 1.8,
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.01, decay: 0.22, sustain: 0, release: 0.18 }
+                    }).toDestination();
+                    this.errorSynth.volume.value = -11;
+
+                    this.bgMusic = new Tone.Synth({
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.18, decay: 0.3, sustain: 0.15, release: 0.9 }
+                    }).toDestination();
+                    this.bgMusic.volume.value = -26;
+
+                    const melodies = [
+                        [{ time: '0:0:0', note: 'C4', dur: '4n' }, { time: '0:1:0', note: 'E4', dur: '4n' }, { time: '0:2:0', note: 'G4', dur: '2n' }],
+                        [{ time: '0:0:0', note: 'F4', dur: '4n' }, { time: '0:1:0', note: 'A4', dur: '4n' }, { time: '0:2:0', note: 'G4', dur: '2n' }]
+                    ];
+
+                    this.bgParts = melodies.map(mel => {
+                        const part = new Tone.Part((time, val) => {
+                            try { this.bgMusic.triggerAttackRelease(val.note, val.dur, time); } catch (_) {}
+                        }, mel);
+                        part.loop = true;
+                        part.loopEnd = '1m';
+                        return part;
+                    });
+
+                    Tone.Transport.loop = true;
+                    Tone.Transport.loopEnd = '8m';
+                    this.bgParts[0].start('0m').stop('4m');
+                    this.bgParts[1].start('4m').stop('8m');
+                    Tone.Transport.bpm.value = 94;
+                    this.initialized = true;
+                } catch (err) {
+                    this.initialized = false;
+                }
+            },
+
+            async playClick() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try { this.uiSynth.triggerAttackRelease('A5', '32n'); } catch (_) {}
+            },
+
+            async playSuccess() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try {
+                    const now = Tone.now();
+                    this.fxSynth.triggerAttackRelease(['C4', 'E4', 'G4', 'C5'], '8n', now);
+                } catch (_) {}
+            },
+
+            async playError() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try { this.errorSynth.triggerAttackRelease('D2', '8n'); } catch (_) {}
+            },
+
+            toggleSfx() {
+                this.isSfxEnabled = !this.isSfxEnabled;
+                const btn = document.getElementById('btn-sfx');
+                if (btn) {
+                    btn.textContent = this.isSfxEnabled ? '🔔' : '🔕';
+                    btn.title = this.isSfxEnabled ? 'Sound Effects: ON' : 'Sound Effects: OFF';
+                    btn.setAttribute('aria-pressed', String(this.isSfxEnabled));
+                    btn.classList.toggle('bg-emerald-700', this.isSfxEnabled);
+                    btn.classList.toggle('hover:bg-emerald-600', this.isSfxEnabled);
+                    btn.classList.toggle('bg-slate-500', !this.isSfxEnabled);
+                    btn.classList.toggle('hover:bg-slate-600', !this.isSfxEnabled);
+                }
+                if (this.isSfxEnabled) this.playClick();
+            },
+
+            async toggleMusic() {
+                if (!(await this.ensureReady())) return;
+                const btn = document.getElementById('btn-music');
+                try {
+                    if (this.isMusicPlaying) {
+                        Tone.Transport.pause();
+                        this.isMusicPlaying = false;
+                    } else {
+                        Tone.Transport.start();
+                        this.isMusicPlaying = true;
+                    }
+                    if (btn) {
+                        btn.title = this.isMusicPlaying ? 'Background Music: ON' : 'Background Music: OFF';
+                        btn.setAttribute('aria-pressed', String(this.isMusicPlaying));
+                        btn.classList.toggle('bg-teal-700', this.isMusicPlaying);
+                        btn.classList.toggle('bg-slate-500', !this.isMusicPlaying);
+                    }
+                } catch (_) {}
+            }
+        };
+
+        /* =====================================================================
+           8. RESPECTFUL SINGLE-VOICE STORYTIME AUDIO ENGINE (Ages 4-6)
+              - Female ranking: en-NZ -> en-AU -> en-GB -> en-US
+              - Strictly pruned Journey-4 Unicode englishSpokenMap
+              - Case-sensitive ALL-CAPS acronym matching (DNA, AI, IV, WUT)
+              - First-pointer iOS Safari speech priming + mobile chunkWatchdog
+              - Unified toggleSpeak() (tap once to play, tap again to stop)
+           ===================================================================== */
+        const SpeechEngine = {
+            modes: [
+                { rate: 0.76, pauseMs: 420, label: 'Slow', icon: '🐢', title: 'Voice Speed: Storytime Slow (Best for Ages 4-6)' },
+                { rate: 0.68, pauseMs: 520, label: 'Extra', icon: '🐌', title: 'Voice Speed: Extra Gentle' },
+                { rate: 0.86, pauseMs: 300, label: 'Normal', icon: '🐇', title: 'Voice Speed: Relaxed Normal' }
+            ],
+            modeIndex: 0,
+            voices: [],
+            selectedVoice: null,
+            userLockedVoice: false,
+            isPrimed: false,
+            isSpeaking: false,
+            activeTargetEl: null,
+            sessionId: 0,
+            chunkTimer: null,
+            chunkWatchdog: null,
+            activeUtterance: null,
+
+            // Pruned Playbook v1.1 Te Reo Māori baseline + active Journey-4 spoken terms only
+            englishSpokenMap: {
+                'Tino pai rawa atu': 'Fantastic work',
+                'Tino Pai Rawa Atu': 'Fantastic work',
+                'Te Mātaiaho': 'the New Zealand curriculum',
+                'Te Whāriki': 'the early learning curriculum',
+                'Kaitiakitanga': 'caring guardianship',
+                'Manaakitanga': 'warm kindness and care',
+                'Pīwakawaka': 'Fantail',
+                'Aotearoa': 'New Zealand',
+                'Kaiako': 'teacher',
+                'Kura': 'school',
+                'Whānau': 'family',
+                'Kia ora': 'Hello',
+                'Ka pai': 'Great job',
+                'Tino pai': 'Awesome job',
+                'Kākāpō': 'night parrot',
+                'Takahē': 'Takahe bird',
+                'Kererū': 'wood pigeon',
+                'Kekeno': 'fur seal',
+                'Whio': 'blue duck',
+                'Ruru': 'morepork owl',
+                'Tūī': 'Tui bird',
+                'omega-3s': 'omega threes',
+                'omega-3': 'omega three',
+                'B-vitamins': 'B vitamins',
+                'B12': 'B twelve',
+                'WUT': 'W U T',
+                'DNA': 'D N A',
+                'AI': 'A I',
+                'IV': 'I V'
+            },
+
+            get pacing() {
+                return this.modes[this.modeIndex];
+            },
+
+            cyclePacing() {
+                this.modeIndex = (this.modeIndex + 1) % this.modes.length;
+                return this.pacing;
+            },
+
+            // Warmly unlocks iOS Safari SpeechSynthesis on the very first user tap without stalling Chromium
+            primeForIOS() {
+                if (this.isPrimed || !('speechSynthesis' in window)) return;
+                this.isPrimed = true;
+                try {
+                    if (this.isSpeaking || window.speechSynthesis.speaking || window.speechSynthesis.pending) return;
+                    const primer = new SpeechSynthesisUtterance(' ');
+                    primer.volume = 0;
+                    primer.rate = 10;
+                    window.speechSynthesis.speak(primer);
+                } catch (_) {}
+            },
+
+            // Score voices: strictly prioritise warm female en-NZ -> en-AU -> en-GB -> en-US
+            scoreVoice(voice) {
+                const lang = (voice.lang || '').replace('_', '-').toLowerCase();
+                if (!lang.startsWith('en')) return -100;
+
+                const name = (voice.name || '').toLowerCase();
+                const maleHints = [
+                    'gordon', 'daniel', 'mitchell', 'david', 'mark', 'george', 'alex', 'fred',
+                    'aaron', 'arthur', 'james', 'william', 'ryan', 'liam', 'oliver', 'thomas',
+                    'guy', 'christopher', 'eric', 'roger', 'steffan', 'rishi', 'male', 'man'
+                ];
+                const femaleHints = [
+                    'molly', 'aria', 'samantha', 'karen', 'catherine', 'natasha', 'hayley',
+                    'hazel', 'sonia', 'libby', 'martha', 'serena', 'kate', 'moira', 'jenny',
+                    'ava', 'allison', 'fiona', 'victoria', 'female', 'woman'
+                ];
+
+                let score = 0;
+                if (lang === 'en-nz') score += 400;
+                else if (lang === 'en-au') score += 300;
+                else if (lang === 'en-gb') score += 200;
+                else if (lang === 'en-us') score += 100;
+                else score += 50;
+
+                if (femaleHints.some(h => name.includes(h))) score += 45;
+                if (maleHints.some(h => name.includes(h))) score -= 180;
+                if (name.includes('natural') || name.includes('google')) score += 15;
+                return score;
+            },
+
+            loadVoices() {
+                if (!('speechSynthesis' in window)) return;
+                const rawVoices = window.speechSynthesis.getVoices() || [];
+                const enVoices = rawVoices.filter(v => (v.lang || '').toLowerCase().startsWith('en'));
+                enVoices.sort((a, b) => this.scoreVoice(b) - this.scoreVoice(a));
+                this.voices = enVoices;
+
+                if (!this.userLockedVoice && enVoices.length > 0) {
+                    this.selectedVoice = enVoices[0];
+                }
+                this.populateVoiceSelector();
+            },
+
+            populateVoiceSelector() {
+                const select = document.getElementById('voice-selector');
+                if (!select) return;
+                select.textContent = '';
+
+                if (this.voices.length === 0) {
+                    const opt = document.createElement('option');
+                    opt.value = '';
+                    opt.textContent = 'Default Browser Voice (Loading...)';
+                    select.appendChild(opt);
+                    return;
+                }
+
+                this.voices.forEach((voice, idx) => {
+                    const opt = document.createElement('option');
+                    opt.value = voice.voiceURI;
+                    const recTag = idx === 0 ? ' ★ Recommended' : '';
+                    opt.textContent = `${voice.name} (${voice.lang})${recTag}`;
+                    if (this.selectedVoice && voice.voiceURI === this.selectedVoice.voiceURI) {
+                        opt.selected = true;
+                    }
+                    select.appendChild(opt);
+                });
+            },
+
+            sanitizeForSpeech(text) {
+                if (!text) return '';
+                let safe = String(text);
+
+                // Sort keys longest-first so multi-word phrases replace cleanly before shorter keys
+                const sortedKeys = Object.keys(this.englishSpokenMap).sort((a, b) => b.length - a.length);
+                for (const key of sortedKeys) {
+                    const replacement = this.englishSpokenMap[key];
+                    const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                    // ALL-CAPS acronym keys match case-sensitively so ordinary words stay intact
+                    const isAcronym = /^[A-Z]{2,6}$/.test(key);
+                    const flags = isAcronym ? 'gu' : 'giu';
+                    const fallbackFlags = isAcronym ? 'g' : 'gi';
+                    try {
+                        const re = new RegExp(`(?<![\\p{L}\\p{M}\\p{N}])(${escaped})(?![\\p{L}\\p{M}\\p{N}])`, flags);
+                        safe = safe.replace(re, replacement);
+                    } catch (_) {
+                        const fallbackRe = new RegExp(`(^|[^a-zA-ZāēīōūĀĒĪŌŪ0-9])(${escaped})(?=[^a-zA-ZāēīōūĀĒĪŌŪ0-9]|$)`, fallbackFlags);
+                        safe = safe.replace(fallbackRe, `$1${replacement}`);
+                    }
+                }
+
+                // Strip emojis so TTS does not read pictographs awkwardly
+                try {
+                    safe = safe.replace(/\p{Extended_Pictographic}/gu, ' ');
+                } catch (_) {}
+
+                // Strip decorative wrapping single quotes while preserving contractions
+                safe = safe.replace(/(^|[^a-zA-ZāēīōūĀĒĪŌŪ])'([^']+)'(?=[^a-zA-ZāēīōūĀĒĪŌŪ]|$)/g, '$1$2');
+
+                // Strip decorative double quotes so words flow smoothly
+                safe = safe.replace(/"([^"]+)"/g, '$1');
+
+                // Convert numeric ranges (e.g., 4–6) into natural spoken phrasing
+                safe = safe.replace(/(\d)\s*[–-]\s*(\d)/g, '$1 to $2');
+
+                // Normalize parenthetical notes and dashes into natural breathing pauses
+                safe = safe.replace(/\s*\(([^)]+)\)/g, ', $1,');
+                safe = safe.replace(/\s*[—–]\s*/g, ', ');
+
+                // Smooth compound nutrition & biochemistry phrases for warm Storytime prosody
+                safe = safe.replace(/\b(whole-food|whole-foods|whole-grain|mail-order|DNA-diet|water-rich|easy-to-absorb|blended-plant|connective-tissue|long-lasting|high-gear|super-fast|built-in|super-speedy|mega-vitamin|mega-pills|stool-test|stool-tests|budget-friendly|planet-kind|low-waste|plant-forward|well-planned|high-fibre|sweat-sensor|lemonade-coloured|pale-straw|glow-in-the-dark|non-medical|calcium-rich|iron-rich|super-strong|brand-new|doctor-advised|four-year-olds|grown-up|doctor-confirmed|social-media|protein-fortified|batch-tested|clean-sport|stigma-free|guilt-free|calorie-counting|fat-soluble|power-station|Para-athletes|cell-power)\b/gi, m => m.replace(/-/g, ' '));
+
+                // Article cleanup after translation
+                safe = safe
+                    .replace(/\b(the)\s+\1\b/gi, '$1')
+                    .replace(/\ba\s+an\b/gi, 'an')
+                    .replace(/\ban\s+a\b/gi, 'a')
+                    .replace(/\ba\s+(hour|idea|open|A I|I V)\b/gi, 'an $1')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+
+                return safe;
+            },
+
+            clearHighlights() {
+                document.querySelectorAll('.tts-active').forEach(el => el.classList.remove('tts-active'));
+            },
+
+            stop() {
+                this.sessionId++;
+                this.isSpeaking = false;
+                this.activeTargetEl = null;
+                if (this.chunkTimer) {
+                    window.clearTimeout(this.chunkTimer);
+                    this.chunkTimer = null;
+                }
+                if (this.chunkWatchdog) {
+                    window.clearTimeout(this.chunkWatchdog);
+                    this.chunkWatchdog = null;
+                }
+                if ('speechSynthesis' in window) {
+                    try { window.speechSynthesis.cancel(); } catch (_) {}
+                }
+                this.clearHighlights();
+                this.activeUtterance = null;
+            },
+
+            // Tap once to listen; tap the same element while speaking to stop cleanly
+            toggleSpeak(text, highlightEl = null, onEndCallback = null) {
+                if (this.isSpeaking && highlightEl && this.activeTargetEl === highlightEl) {
+                    this.stop();
+                    return;
+                }
+                this.speak(text, highlightEl, onEndCallback);
+            },
+
+            speak(text, highlightEl = null, onEndCallback = null) {
+                if (!('speechSynthesis' in window)) {
+                    if (typeof onEndCallback === 'function') TimerManager.schedule(onEndCallback, 400);
+                    return;
+                }
+
+                this.stop();
+                const currentSession = this.sessionId;
+                this.isSpeaking = true;
+                this.activeTargetEl = highlightEl;
+
+                this.chunkTimer = window.setTimeout(() => {
+                    if (currentSession !== this.sessionId) return;
+                    if (!this.selectedVoice) this.loadVoices();
+
+                    try {
+                        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+                    } catch (_) {}
+
+                    const cleanText = this.sanitizeForSpeech(text);
+                    if (!cleanText) {
+                        this.stop();
+                        return;
+                    }
+
+                    const rawChunks = cleanText.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [cleanText];
+                    const chunks = rawChunks.map(c => c.trim()).filter(Boolean);
+                    const pacing = this.pacing;
+                    let idx = 0;
+
+                    const finish = () => {
+                        if (currentSession !== this.sessionId) return;
+                        if (this.chunkWatchdog) {
+                            window.clearTimeout(this.chunkWatchdog);
+                            this.chunkWatchdog = null;
+                        }
+                        this.isSpeaking = false;
+                        this.activeTargetEl = null;
+                        this.clearHighlights();
+                        this.activeUtterance = null;
+                        if (typeof onEndCallback === 'function') onEndCallback();
+                    };
+
+                    const nextChunk = () => {
+                        if (currentSession !== this.sessionId) return;
+                        if (this.chunkWatchdog) {
+                            window.clearTimeout(this.chunkWatchdog);
+                            this.chunkWatchdog = null;
+                        }
+                        if (idx >= chunks.length) {
+                            finish();
+                            return;
+                        }
+
+                        const chunkText = chunks[idx];
+                        const utt = new SpeechSynthesisUtterance(chunkText);
+                        this.activeUtterance = utt;
+                        if (this.selectedVoice) utt.voice = this.selectedVoice;
+                        utt.rate = pacing.rate;
+                        utt.pitch = 1.03;
+
+                        let chunkDone = false;
+                        const advanceChunk = () => {
+                            if (chunkDone || currentSession !== this.sessionId) return;
+                            chunkDone = true;
+                            if (this.chunkWatchdog) {
+                                window.clearTimeout(this.chunkWatchdog);
+                                this.chunkWatchdog = null;
+                            }
+                            idx++;
+                            if (idx < chunks.length) {
+                                this.chunkTimer = window.setTimeout(nextChunk, pacing.pauseMs);
+                            } else {
+                                finish();
+                            }
+                        };
+
+                        if (highlightEl && idx === 0) {
+                            utt.onstart = () => {
+                                if (currentSession === this.sessionId) highlightEl.classList.add('tts-active');
+                            };
+                        }
+
+                        utt.onend = advanceChunk;
+                        utt.onerror = () => {
+                            if (currentSession !== this.sessionId) return;
+                            finish();
+                        };
+
+                        // Mobile Chrome/Safari watchdog: recovers cleanly if browser silently drops onend
+                        const wordCount = Math.max(1, chunkText.split(/\s+/).length);
+                        const watchdogMs = Math.max(3200, Math.round((wordCount * 650) / pacing.rate) + 1500);
+                        this.chunkWatchdog = window.setTimeout(advanceChunk, watchdogMs);
+
+                        try {
+                            window.speechSynthesis.speak(utt);
+                        } catch (_) {
+                            finish();
+                        }
+                    };
+
+                    nextChunk();
+                }, 45);
+            }
+        };
+
+        /* =====================================================================
+           9. DOM HELPERS (Zero dynamic innerHTML: strictly textContent & cloneNode)
+           ===================================================================== */
+        function mountTemplate(targetEl, templateId) {
+            if (!targetEl) return;
+            targetEl.textContent = '';
+            const tpl = document.getElementById(templateId);
+            if (tpl && tpl.content) {
+                targetEl.appendChild(tpl.content.cloneNode(true));
+            }
+        }
+
+        function clearConfetti() {
+            document.querySelectorAll('.particle').forEach(el => el.remove());
+        }
+
+        function burstNutritionConfetti(x, y) {
+            // Respect reduced-motion preference
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+            const symbols = ['🍎', '⭐', '💧', '🥗', '🫐', '🌟', '💚'];
+            for (let i = 0; i < 24; i++) {
+                const particle = document.createElement('div');
+                particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+                particle.className = 'particle drop-shadow-md';
+                particle.style.left = x + 'px';
+                particle.style.top = y + 'px';
+
+                const angle = Math.random() * Math.PI * 2;
+                const velocity = 75 + Math.random() * 145;
+                particle.style.setProperty('--tx', `calc(-50% + ${Math.cos(angle) * velocity}px)`);
+                particle.style.setProperty('--ty', `calc(-50% + ${Math.sin(angle) * velocity}px)`);
+                particle.style.setProperty('--rot', `${Math.random() * 360}deg`);
+
+                // Remove reliably on animationend with an independent fallback
+                particle.addEventListener('animationend', () => particle.remove(), { once: true });
+                document.body.appendChild(particle);
+                window.setTimeout(() => { if (particle.isConnected) particle.remove(); }, 1100);
+            }
+        }
+
+        /* =====================================================================
+           10. SCREEN ISOLATION, HUB RENDERING & NON-POLLUTING QA UNLOCK CONTROLS
+           ===================================================================== */
+        function setActiveScreen(screenName) {
+            const hubEl = document.getElementById('screen-hub');
+            const levelEl = document.getElementById('screen-level');
+            const isHub = screenName === 'hub';
+
+            if (hubEl) {
+                hubEl.setAttribute('aria-hidden', String(!isHub));
+                hubEl.inert = !isHub;
+            }
+            if (levelEl) {
+                levelEl.setAttribute('aria-hidden', String(isHub));
+                levelEl.inert = isHub;
+            }
+        }
+
+        function updateQaUI() {
+            const qaBtn = document.getElementById('btn-qa-unlock');
+            if (qaBtn) {
+                qaBtn.textContent = GameState.qaUnlockAll ? '🔓 QA: Unlock All (ON)' : '🔓 QA: Unlock All (OFF)';
+                qaBtn.setAttribute('aria-pressed', String(GameState.qaUnlockAll));
+                qaBtn.classList.toggle('bg-amber-700', GameState.qaUnlockAll);
+                qaBtn.classList.toggle('hover:bg-amber-600', GameState.qaUnlockAll);
+                qaBtn.classList.toggle('bg-indigo-700', !GameState.qaUnlockAll);
+                qaBtn.classList.toggle('hover:bg-indigo-600', !GameState.qaUnlockAll);
+            }
+
+            const hubQaBanner = document.getElementById('hub-qa-banner');
+            if (hubQaBanner) hubQaBanner.classList.toggle('hidden', !GameState.qaUnlockAll);
+
+            const levelQaBanner = document.getElementById('level-qa-banner');
+            if (levelQaBanner) levelQaBanner.classList.toggle('hidden', !GameState.qaUnlockAll);
+        }
+
+        function renderHub() {
+            const activeLevels = CurriculumHelper.getActiveLevels();
+            const totalConcepts = CurriculumHelper.getTotalActiveConcepts();
+            const masteredCount = GameState.getActiveMasteredCount();
+
+            const modeTag = document.getElementById('hub-mode-tag');
+            if (modeTag) {
+                modeTag.textContent = `🍎 Journey 4 • Global ${totalConcepts} • Ages 4–6 Sports Nutrition & Biochemistry`;
+            }
+
+            const masteryPill = document.getElementById('hub-mastery-pill');
+            if (masteryPill) {
+                masteryPill.textContent = `⭐ ${masteredCount} / ${totalConcepts} Concepts Mastered`;
+            }
+
+            updateQaUI();
+
+            const container = document.getElementById('map-nodes');
+            if (!container) return;
+            container.textContent = '';
+
+            activeLevels.forEach(level => {
+                const isLocked = !GameState.qaUnlockAll && level.id > GameState.unlockedLevel;
+                const masteredInLevel = level.questions.filter(q => GameState.masteredConcepts.has(q.conceptNumber)).length;
+                const isComplete = masteredInLevel === level.questions.length;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                if (isLocked) btn.disabled = true; // WCAG keyboard & screen-reader lock hygiene
+                btn.className = `game-btn p-4 sm:p-6 rounded-3xl border-4 border-white text-left flex items-center gap-3.5 sm:gap-5 w-full ${
+                    isLocked
+                        ? 'bg-slate-200 level-locked text-slate-500'
+                        : isComplete
+                            ? 'bg-emerald-50 hover:bg-emerald-100/90 shadow-lg ring-2 ring-emerald-300'
+                            : 'bg-white hover:bg-emerald-50/70 shadow-lg'
+                }`;
+
+                const iconDiv = document.createElement('div');
+                iconDiv.className = 'text-4xl sm:text-5xl drop-shadow-sm shrink-0';
+                iconDiv.textContent = isLocked ? '🔒' : level.icon;
+
+                const infoDiv = document.createElement('div');
+                infoDiv.className = 'flex-1 min-w-0';
+
+                const titleRow = document.createElement('div');
+                titleRow.className = 'flex items-center justify-between gap-2';
+
+                const titleEl = document.createElement('div');
+                titleEl.className = 'text-lg sm:text-2xl text-slate-800 truncate serif-heading';
+                titleEl.textContent = level.title;
+
+                const starBadge = document.createElement('span');
+                starBadge.className = `text-xs font-extrabold px-2.5 py-0.5 rounded-full shrink-0 ${
+                    isComplete ? 'bg-amber-200 text-amber-950' : 'bg-slate-100 text-slate-700'
+                }`;
+                starBadge.textContent = `${masteredInLevel}/${level.questions.length} ⭐`;
+
+                titleRow.appendChild(titleEl);
+                titleRow.appendChild(starBadge);
+
+                const subEl = document.createElement('div');
+                subEl.className = `text-xs sm:text-sm font-extrabold uppercase tracking-wide mt-1 truncate ${
+                    isLocked ? 'text-slate-500' : 'text-emerald-800'
+                }`;
+                subEl.textContent = isLocked ? 'Complete previous level to unlock' : level.subject;
+
+                infoDiv.appendChild(titleRow);
+                infoDiv.appendChild(subEl);
+
+                btn.appendChild(iconDiv);
+                btn.appendChild(infoDiv);
+
+                if (!isLocked) {
+                    btn.addEventListener('click', () => loadLevel(level, false));
+                }
+                container.appendChild(btn);
+            });
+        }
+
+        /* =====================================================================
+           11. LEVEL PLAY SCREEN & MASTERY-DRIVEN STAR RENDERER
+           ===================================================================== */
+        function renderLevelStars(level) {
+            const progressContainer = document.getElementById('level-progress');
+            if (!progressContainer) return;
+            progressContainer.textContent = '';
+
+            level.questions.forEach(q => {
+                const isMastered = GameState.isConceptMastered(q.conceptNumber);
+                const star = document.createElement('span');
+                star.textContent = '⭐';
+                star.className = `text-xs sm:text-xl leading-none ${
+                    isMastered ? 'star-filled text-amber-400' : 'star-empty text-slate-300'
+                }`;
+                star.setAttribute('aria-label', isMastered ? 'Mastered' : 'Not yet mastered');
+                progressContainer.appendChild(star);
+            });
+        }
+
+        function loadLevel(level, isNextQuestion = false) {
+            if (!isNextQuestion && GameState.currentScreen === 'level') return;
+            TimerManager.clearAll();
+            clearConfetti();
+            SpeechEngine.stop();
+
+            GameState.currentLevelObj = level;
+            GameState.currentScreen = 'level';
+            GameState.questionSolved = false;
+            GameState.isAdvancing = false;
+
+            updateQaUI();
+
+            const nextBtn = document.getElementById('btn-next-question');
+            if (nextBtn) nextBtn.disabled = false;
+
+            if (!isNextQuestion) {
+                GameState.currentQuestionIndex = 0;
+                document.getElementById('screen-hub').classList.replace('slide-in-right', 'slide-out-left');
+                document.getElementById('screen-level').classList.replace('slide-out-right', 'slide-in-right');
+                setActiveScreen('level');
+            }
+
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+
+            // Mastery-driven stars (never prematurely lit)
+            renderLevelStars(level);
+
+            // Concept visibility pill for parents & kaiako
+            const badge = document.getElementById('concept-badge');
+            if (badge) {
+                badge.textContent = `Concept #${currentQ.conceptNumber} • ${currentQ.conceptName}`;
+            }
+
+            // Prompt, visual icon, and native wildlife SVG host
+            document.getElementById('level-instruction').textContent = currentQ.instruction;
+            document.getElementById('level-visual').textContent = currentQ.visualEmoji;
+
+            const charEl = document.getElementById('level-character');
+            mountTemplate(charEl, level.characterId);
+            charEl.className = 'animate-float transform origin-bottom filter drop-shadow-xl';
+
+            // Reset feedback banners
+            const hintBanner = document.getElementById('feedback-hint-banner');
+            if (hintBanner) hintBanner.classList.add('hidden');
+            const celebPanel = document.getElementById('celebration-panel');
+            if (celebPanel) celebPanel.classList.add('hidden');
+
+            // Render 3 Fisher-Yates shuffled tactile pastel cards
+            const optionsContainer = document.getElementById('level-options');
+            optionsContainer.textContent = '';
+
+            const pastelPalettes = [
+                'bg-emerald-50 border-emerald-300 text-emerald-950',
+                'bg-sky-50 border-sky-300 text-sky-950',
+                'bg-amber-50 border-amber-300 text-amber-950'
+            ];
+
+            const shuffledOptions = shuffleArray(currentQ.options);
+
+            shuffledOptions.forEach((optText, idx) => {
+                const row = document.createElement('div');
+                row.className = 'flex items-stretch gap-2 sm:gap-3 w-full';
+
+                const baseClass = `option-answer-btn game-btn ${pastelPalettes[idx % pastelPalettes.length]} hover:brightness-95 font-extrabold text-base sm:text-2xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[74px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-md text-center`;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = baseClass;
+                btn.dataset.baseClass = baseClass;
+                btn.dataset.cooldown = 'false';
+                btn.dataset.silentClick = 'true';
+
+                const labelSpan = document.createElement('span');
+                labelSpan.textContent = optText;
+                btn.appendChild(labelSpan);
+
+                btn.addEventListener('click', () => handleAnswerSelection(optText, level, btn));
+
+                const ttsBtn = document.createElement('button');
+                ttsBtn.type = 'button';
+                ttsBtn.dataset.silentClick = 'true';
+                ttsBtn.className = 'option-tts-btn game-btn bg-sky-100 hover:bg-sky-200 border-sky-300 text-sky-950 rounded-3xl border-4 px-3.5 sm:px-5 flex items-center justify-center text-xl sm:text-3xl shadow-md shrink-0';
+                ttsBtn.title = 'Listen to this choice';
+                ttsBtn.setAttribute('aria-label', 'Listen to choice: ' + optText);
+                ttsBtn.textContent = '🔊';
+                ttsBtn.addEventListener('click', e => {
+                    e.stopPropagation();
+                    if (GameState.questionSolved) return;
+                    SpeechEngine.toggleSpeak(optText, btn);
+                });
+
+                row.appendChild(btn);
+                row.appendChild(ttsBtn);
+                optionsContainer.appendChild(row);
+            });
+
+            const playArea = document.getElementById('level-playarea');
+            if (playArea) playArea.scrollTop = 0;
+
+            // Read the prompt aloud automatically on load
+            SpeechEngine.speak(currentQ.instruction, document.getElementById('instruction-box'));
+        }
+
+        /* =====================================================================
+           12. ANSWER VALIDATION (Double-Tap Protected + Dynamic Mastery + Next!)
+           ===================================================================== */
+        function handleAnswerSelection(selectedText, level, btnElement) {
+            if (GameState.questionSolved) return;
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+            const isLastInLevel = GameState.currentQuestionIndex === level.questions.length - 1;
+            const maxLevelId = CurriculumHelper.getMaxLevelId();
+
+            if (selectedText === currentQ.correctAnswer) {
+                GameState.questionSolved = true;
+
+                // Record mastery cleanly: isolated during QA Preview Mode, persisted during live learner play
+                if (GameState.qaUnlockAll) {
+                    GameState.qaMasteredConcepts.add(currentQ.conceptNumber);
+                } else {
+                    GameState.masteredConcepts.add(currentQ.conceptNumber);
+                    const nextLevelId = CurriculumHelper.getNextLevelId(level.id);
+                    if (isLastInLevel && nextLevelId && GameState.unlockedLevel === level.id) {
+                        GameState.unlockedLevel = nextLevelId;
+                    }
+                    GameState.save();
+                }
+                renderLevelStars(level);
+
+                SoundManager.playSuccess();
+
+                // Lock option buttons cleanly and clear any lingering rose-red wrong-tap flashes
+                const optionsContainer = document.getElementById('level-options');
+                optionsContainer.querySelectorAll('.option-answer-btn').forEach(el => {
+                    el.disabled = true;
+                    if (el !== btnElement && el.dataset.baseClass) {
+                        el.className = el.dataset.baseClass;
+                        el.dataset.cooldown = 'false';
+                    }
+                });
+                optionsContainer.querySelectorAll('.option-tts-btn').forEach(el => {
+                    el.disabled = true;
+                });
+
+                // Highlight winning card in celebratory emerald (high contrast emerald-700)
+                btnElement.className = 'option-answer-btn game-btn bg-emerald-700 border-emerald-800 text-white font-extrabold text-base sm:text-2xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[74px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-2xl text-center scale-[1.02]';
+
+                // Hide any previous retry hint
+                const hintBanner = document.getElementById('feedback-hint-banner');
+                if (hintBanner) hintBanner.classList.add('hidden');
+
+                // Burst sports nutrition confetti from button center
+                const rect = btnElement.getBoundingClientRect();
+                burstNutritionConfetti(rect.left + rect.width / 2, rect.top + rect.height / 2);
+
+                // Make native wildlife friend bounce joyfully
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float', 'error-shake');
+                    charEl.classList.add('animate-bounce-fast');
+                }
+
+                // Reveal inline Celebration Banner & Big Tactile "Next Discovery!" Button
+                const celebPanel = document.getElementById('celebration-panel');
+                const celebMsg = document.getElementById('celebration-msg');
+                const nextBtn = document.getElementById('btn-next-question');
+
+                if (celebMsg) celebMsg.textContent = currentQ.successMsg;
+                if (nextBtn) {
+                    nextBtn.textContent = isLastInLevel
+                        ? (level.id === maxLevelId ? 'Grand Finale! 👑' : 'Finish Level! 🍎')
+                        : 'Next Discovery! ➡️';
+                }
+                if (celebPanel) {
+                    celebPanel.classList.remove('hidden');
+                    TimerManager.schedule(() => {
+                        // Container-scoped smooth scroll prevents iOS Safari position:fixed viewport jumps
+                        const playArea = document.getElementById('level-playarea');
+                        if (playArea) {
+                            const targetTop = Math.max(0, celebPanel.offsetTop - Math.round(playArea.clientHeight * 0.25));
+                            playArea.scrollTo({ top: targetTop, behavior: 'smooth' });
+                        }
+                    }, 120);
+                }
+
+                // Speak the joyful takeaway aloud
+                SpeechEngine.speak(currentQ.successMsg, celebPanel);
+            } else {
+                // Double-tap wrong-answer protection using dataset.baseClass & dataset.cooldown
+                if (btnElement.dataset.cooldown === 'true') return;
+                btnElement.dataset.cooldown = 'true';
+
+                SoundManager.playError();
+
+                btnElement.className = 'option-answer-btn game-btn bg-rose-600 border-rose-700 text-white font-extrabold text-base sm:text-2xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[74px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-md text-center';
+
+                TimerManager.schedule(() => {
+                    if (!GameState.questionSolved && btnElement.dataset.baseClass) {
+                        btnElement.className = btnElement.dataset.baseClass;
+                    }
+                    btnElement.dataset.cooldown = 'false';
+                }, 650);
+
+                // Gentle wobble on bird host
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float');
+                    void charEl.offsetWidth;
+                    charEl.classList.add('error-shake');
+                    TimerManager.schedule(() => {
+                        if (!GameState.questionSolved) {
+                            charEl.classList.remove('error-shake');
+                            charEl.classList.add('animate-float');
+                        }
+                    }, 440);
+                }
+
+                // Show gentle encouraging retry hint banner + speak clue
+                const hintBanner = document.getElementById('feedback-hint-banner');
+                const hintText = document.getElementById('feedback-hint-text');
+                if (hintText) hintText.textContent = currentQ.hint;
+                if (hintBanner) {
+                    hintBanner.classList.remove('hidden');
+                    // Reveal hint banner smoothly if child scrolled down to Option 3 on a narrow smartphone
+                    const playArea = document.getElementById('level-playarea');
+                    if (playArea && hintBanner.offsetTop < playArea.scrollTop + 12) {
+                        playArea.scrollTo({ top: Math.max(0, hintBanner.offsetTop - 16), behavior: 'smooth' });
+                    }
+                }
+
+                SpeechEngine.speak(currentQ.hint, hintBanner);
+            }
+        }
+
+        function advanceAfterRightAnswer() {
+            if (GameState.isAdvancing) return;
+            const level = GameState.currentLevelObj;
+            if (!level) return;
+
+            GameState.isAdvancing = true;
+            const nextBtn = document.getElementById('btn-next-question');
+            if (nextBtn) nextBtn.disabled = true;
+
+            TimerManager.clearAll();
+            SpeechEngine.stop();
+
+            const maxLevelId = CurriculumHelper.getMaxLevelId();
+            const totalConcepts = CurriculumHelper.getTotalActiveConcepts();
+            const qaSuffix = GameState.qaUnlockAll ? ' (QA Preview — saved learner progress unchanged.)' : '';
+
+            if (GameState.currentQuestionIndex < level.questions.length - 1) {
+                GameState.currentQuestionIndex++;
+                loadLevel(level, true);
+            } else if (level.id === maxLevelId) {
+                mountTemplate(document.getElementById('finale-mascot'), 'svg-piwakawaka');
+                const finaleMsg = document.getElementById('finale-msg');
+                if (finaleMsg) {
+                    finaleMsg.textContent = `You completed all ${totalConcepts} Sports Nutrition & Exercise Biochemistry concepts! You know how food powers tiny cells and fuels joyful, healthy movement for life!${qaSuffix}`;
+                }
+                ModalManager.open('modal-finale', 'finale-box', 'btn-finale-map');
+                burstNutritionConfetti(window.innerWidth / 2, window.innerHeight / 3);
+                SpeechEngine.speak(`Tino pai rawa atu! You completed all ${totalConcepts} Sports Nutrition and Exercise Biochemistry concepts! You know how food powers tiny cells and fuels joyful, healthy movement for life!`);
+            } else {
+                document.getElementById('success-title').textContent = `Ka pai! ${level.title} Complete!`;
+                document.getElementById('success-msg').textContent = `You unlocked ${level.questions.length} more awesome nutrition and cell-power superpowers! Ready for the next adventure?${qaSuffix}`;
+                ModalManager.open('modal-success', 'success-box', 'btn-next-level');
+                SpeechEngine.speak('Ka pai! Level complete! Ready for the next Sports Nutrition and Exercise Biochemistry adventure?');
+            }
+        }
+
+        function returnToHub(focusHub = false) {
+            if (GameState.currentScreen === 'hub') return;
+            TimerManager.clearAll();
+            clearConfetti();
+            SpeechEngine.stop();
+            GameState.currentScreen = 'hub';
+            GameState.questionSolved = false;
+            GameState.isAdvancing = false;
+            document.getElementById('screen-level').classList.replace('slide-in-right', 'slide-out-right');
+            document.getElementById('screen-hub').classList.replace('slide-out-left', 'slide-in-right');
+            setActiveScreen('hub');
+            renderHub();
+            const hubScroll = document.getElementById('hub-scroll-area');
+            if (hubScroll) hubScroll.scrollTop = 0;
+            if (focusHub) {
+                const hubBanner = document.getElementById('hub-banner');
+                if (hubBanner) hubBanner.focus();
+            }
+        }
+
+        function closeAllModalsOnEscape() {
+            const resetModal = document.getElementById('modal-reset-confirm');
+            if (resetModal && !resetModal.classList.contains('hidden')) {
+                ModalManager.close('modal-reset-confirm', null, true);
+                return;
+            }
+            const educatorModal = document.getElementById('modal-educator');
+            if (educatorModal && !educatorModal.classList.contains('hidden')) {
+                SpeechEngine.stop();
+                ModalManager.close('modal-educator', 'educator-box', true);
+                return;
+            }
+            const successModal = document.getElementById('modal-success');
+            if (successModal && !successModal.classList.contains('hidden')) {
+                ModalManager.close('modal-success', 'success-box', false);
+                returnToHub(true);
+                return;
+            }
+            const finaleModal = document.getElementById('modal-finale');
+            if (finaleModal && !finaleModal.classList.contains('hidden')) {
+                ModalManager.close('modal-finale', 'finale-box', false);
+                returnToHub(true);
+            }
+        }
+
+        /* =====================================================================
+           13. SINGLE-BOUND EVENT LISTENERS & WINDOW.ONLOAD BOOTSTRAP
+           ===================================================================== */
+        window.onload = function () {
+            GameState.load();
+
+            // Mount Flagship Pīwakawaka on Hub Header
+            mountTemplate(document.getElementById('hub-mascot'), 'svg-piwakawaka');
+
+            // Initialize Respectful Single-Voice Audio Engine + iOS Safari first-tap primer
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.onvoiceschanged = () => SpeechEngine.loadVoices();
+                SpeechEngine.loadVoices();
+                document.addEventListener('pointerdown', () => SpeechEngine.primeForIOS(), { once: true, passive: true });
+            }
+
+            // Global Escape key handler for accessible dialog dismissal
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape') closeAllModalsOnEscape();
+            });
+
+            // Mobile lock-screen & tab-switch audio hygiene (prevents ghost speech or stuck TTS state)
+            document.addEventListener('visibilitychange', () => {
+                if (document.hidden) {
+                    SpeechEngine.stop();
+                    if (SoundManager.isMusicPlaying && typeof Tone !== 'undefined') {
+                        try {
+                            Tone.Transport.pause();
+                            SoundManager.isMusicPlaying = false;
+                            const musicBtn = document.getElementById('btn-music');
+                            if (musicBtn) {
+                                musicBtn.title = 'Background Music: OFF';
+                                musicBtn.setAttribute('aria-pressed', 'false');
+                                musicBtn.classList.remove('bg-teal-700');
+                                musicBtn.classList.add('bg-slate-500');
+                            }
+                        } catch (_) {}
+                    }
+                }
+            });
+
+            // Navigation buttons
+            document.getElementById('btn-back').addEventListener('click', () => returnToHub(false));
+            document.getElementById('btn-next-question').addEventListener('click', advanceAfterRightAnswer);
+
+            document.getElementById('btn-next-level').addEventListener('click', () => {
+                ModalManager.close('modal-success', 'success-box', false);
+                returnToHub(true);
+            });
+
+            document.getElementById('btn-finale-map').addEventListener('click', () => {
+                ModalManager.close('modal-finale', 'finale-box', false);
+                returnToHub(true);
+            });
+
+            // Single-bound unified SpeechEngine.toggleSpeak() listeners
+            document.getElementById('btn-speech').addEventListener('click', () => {
+                if (GameState.currentScreen === 'hub') {
+                    const hubScroll = document.getElementById('hub-scroll-area');
+                    if (hubScroll && hubScroll.scrollTop > 20) {
+                        hubScroll.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                    SpeechEngine.toggleSpeak(
+                        document.getElementById('hub-instruction').textContent,
+                        document.getElementById('hub-banner')
+                    );
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    const textToRead = GameState.questionSolved ? q.successMsg : q.instruction;
+                    const targetEl = GameState.questionSolved
+                        ? document.getElementById('celebration-panel')
+                        : document.getElementById('instruction-box');
+                    const playArea = document.getElementById('level-playarea');
+                    if (playArea) {
+                        if (!GameState.questionSolved && playArea.scrollTop > 20) {
+                            playArea.scrollTo({ top: 0, behavior: 'smooth' });
+                        } else if (GameState.questionSolved && targetEl) {
+                            const targetTop = Math.max(0, targetEl.offsetTop - Math.round(playArea.clientHeight * 0.25));
+                            playArea.scrollTo({ top: targetTop, behavior: 'smooth' });
+                        }
+                    }
+                    SpeechEngine.toggleSpeak(textToRead, targetEl);
+                }
+            });
+
+            const instructionBox = document.getElementById('instruction-box');
+            const handleInstructionTap = () => {
+                if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    SpeechEngine.toggleSpeak(q.instruction, instructionBox);
+                }
+            };
+            instructionBox.addEventListener('click', handleInstructionTap);
+            instructionBox.addEventListener('keydown', e => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleInstructionTap();
+                }
+            });
+
+            // Storytime Speech Pacing toggle
+            document.getElementById('btn-speed').addEventListener('click', () => {
+                const mode = SpeechEngine.cyclePacing();
+                document.getElementById('speed-icon').textContent = mode.icon;
+                document.getElementById('speed-label').textContent = mode.label;
+                const speedBtn = document.getElementById('btn-speed');
+                speedBtn.title = mode.title;
+                speedBtn.setAttribute('aria-label', mode.title);
+
+                if (GameState.currentScreen === 'hub') {
+                    const hubScroll = document.getElementById('hub-scroll-area');
+                    if (hubScroll && hubScroll.scrollTop > 20) {
+                        hubScroll.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                    SpeechEngine.speak(
+                        document.getElementById('hub-instruction').textContent,
+                        document.getElementById('hub-banner')
+                    );
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    const textToRead = GameState.questionSolved ? q.successMsg : q.instruction;
+                    const targetEl = GameState.questionSolved
+                        ? document.getElementById('celebration-panel')
+                        : instructionBox;
+                    const playArea = document.getElementById('level-playarea');
+                    if (playArea) {
+                        if (!GameState.questionSolved && playArea.scrollTop > 20) {
+                            playArea.scrollTo({ top: 0, behavior: 'smooth' });
+                        } else if (GameState.questionSolved && targetEl) {
+                            const targetTop = Math.max(0, targetEl.offsetTop - Math.round(playArea.clientHeight * 0.25));
+                            playArea.scrollTo({ top: targetTop, behavior: 'smooth' });
+                        }
+                    }
+                    SpeechEngine.speak(textToRead, targetEl);
+                }
+            });
+
+            // Mobile scroll cue smooth scroll
+            document.getElementById('btn-scroll-cue').addEventListener('click', () => {
+                const playArea = document.getElementById('level-playarea');
+                const optionsEl = document.getElementById('level-options');
+                if (playArea && optionsEl) {
+                    playArea.scrollTo({ top: Math.max(0, optionsEl.offsetTop - 20), behavior: 'smooth' });
+                }
+            });
+
+            // Decoupled SFX & Background Music controls
+            document.getElementById('btn-sfx').addEventListener('click', () => SoundManager.toggleSfx());
+            document.getElementById('btn-music').addEventListener('click', () => SoundManager.toggleMusic());
+
+            // Global click SFX respecting data-silent-click="true"
+            document.body.addEventListener('click', e => {
+                const btn = e.target.closest('.game-btn');
+                if (!btn) return;
+                if (btn.dataset.silentClick === 'true' || btn.id === 'btn-sfx' || btn.id === 'btn-music') return;
+                SoundManager.playClick();
+            });
+
+            // Educator Notes Modal & Voice Selector (with WCAG background inert + focus restoration)
+            const educatorModal = document.getElementById('modal-educator');
+            const closeEducatorModal = () => {
+                SpeechEngine.stop();
+                ModalManager.close('modal-educator', 'educator-box', true);
+            };
+
+            document.getElementById('btn-educator').addEventListener('click', () => {
+                SpeechEngine.stop();
+                SpeechEngine.loadVoices();
+                ModalManager.open('modal-educator', 'educator-box', 'btn-close-educator-top');
+            });
+
+            document.getElementById('btn-close-educator').addEventListener('click', closeEducatorModal);
+            document.getElementById('btn-close-educator-top').addEventListener('click', closeEducatorModal);
+            educatorModal.addEventListener('click', e => {
+                if (e.target === educatorModal) closeEducatorModal();
+            });
+
+            document.getElementById('voice-selector').addEventListener('change', e => {
+                const chosen = SpeechEngine.voices.find(v => v.voiceURI === e.target.value);
+                if (chosen) {
+                    SpeechEngine.selectedVoice = chosen;
+                    SpeechEngine.userLockedVoice = true;
+                }
+            });
+
+            document.getElementById('btn-test-voice').addEventListener('click', () => {
+                SpeechEngine.toggleSpeak(
+                    'Kia ora! Pīwakawaka says ka pai! Let us explore how yummy kai powers tiny cells, keeps tummies happy, and fuels active play for life!',
+                    document.getElementById('btn-test-voice')
+                );
+            });
+
+            // Toggleable Non-Polluting QA Unlock All & Custom Reset Confirmation Modal
+            document.getElementById('btn-qa-unlock').addEventListener('click', () => {
+                GameState.qaUnlockAll = !GameState.qaUnlockAll;
+                if (!GameState.qaUnlockAll) {
+                    GameState.qaMasteredConcepts.clear();
+                }
+                renderHub();
+            });
+
+            const resetModal = document.getElementById('modal-reset-confirm');
+            document.getElementById('btn-reset-progress').addEventListener('click', () => {
+                SpeechEngine.stop();
+                ModalManager.open('modal-reset-confirm', null, 'btn-cancel-reset');
+            });
+
+            document.getElementById('btn-cancel-reset').addEventListener('click', () => {
+                ModalManager.close('modal-reset-confirm', null, true);
+            });
+
+            resetModal.addEventListener('click', e => {
+                if (e.target === resetModal) ModalManager.close('modal-reset-confirm', null, true);
+            });
+
+            document.getElementById('btn-confirm-reset').addEventListener('click', () => {
+                ModalManager.close('modal-reset-confirm', null, true);
+                GameState.reset();
+                renderHub();
+            });
+
+            renderHub();
+            setActiveScreen('hub');
+        };
+    </script>
+</body>
+</html>
